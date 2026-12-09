@@ -61,7 +61,7 @@ cd ../..
 Build dependencies and the Gecko engine.
 
 ```bash
-./tools/development/build-idevice.sh
+./tools/development/build-deps.sh
 
 # After system or Xcocde updates only: Install Mozilla's own LLVM build chain containing the lld linker, cbindgen and WASM targets.
 rm -rf ~/.mozbuild

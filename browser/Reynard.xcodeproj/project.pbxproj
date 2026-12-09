@@ -12,7 +12,6 @@
 		01GECKO0022F2F289C001F0001 /* GeckoView.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 01GECKO0002F2F289C001F0001 /* GeckoView.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		02WCPBF12F3000000000001 /* Reynard Helper.appex in Embed Process Extensions */ = {isa = PBXBuildFile; fileRef = 02WCPAPP2F3000000000001 /* Reynard Helper.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		03OLPBF12F3100000000001 /* OpenIn.appex in Embed Process Extensions */ = {isa = PBXBuildFile; fileRef = 03OLAPP2F3100000000001 /* OpenIn.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		0A21DA010000000000000001 /* ZIPFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = 0A21DA010000000000000002 /* ZIPFoundation */; };
 		A0015F1830A33BDC000C4756 /* TorManager-iOS-UI in Frameworks */ = {isa = PBXBuildFile; productRef = A0015F1730A33BDC000C4756 /* TorManager-iOS-UI */; };
 /* End PBXBuildFile section */
 
@@ -108,9 +107,11 @@
 		018C67B02F2F289E001F0BBB /* Exceptions for "Reynard" folder in "Reynard" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
-				JIT/RPPairing/libidevice_ffi.a,
 				JIT/Unsandboxed/ptrace_jit.c,
 				Resources/Info.plist,
+				ThirdParty/idevice/libidevice_ffi.a,
+				ThirdParty/ZIPFoundation/libZIPFoundation.a,
+				ThirdParty/ZIPFoundation/ZIPFoundation.swiftmodule,
 			);
 			target = 018C679D2F2F289C001F0BBB /* Reynard */;
 		};
@@ -205,7 +206,6 @@
 			files = (
 				A0015F1830A33BDC000C4756 /* TorManager-iOS-UI in Frameworks */,
 				01GECKO0012F2F289C001F0001 /* GeckoView.framework in Frameworks */,
-				0A21DA010000000000000001 /* ZIPFoundation in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -312,7 +312,6 @@
 			);
 			name = Reynard;
 			packageProductDependencies = (
-				0A21DA010000000000000002 /* ZIPFoundation */,
 				A0015F1730A33BDC000C4756 /* TorManager-iOS-UI */,
 			);
 			productName = Reynard;
@@ -422,11 +421,11 @@
 				"zh-Hant",
 				de,
 				vi,
+				ko,
 			);
 			mainGroup = 018C67952F2F289C001F0BBB;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				0A21DA010000000000000003 /* XCRemoteSwiftPackageReference "ZIPFoundation" */,
 				A0015F1530A339AF000C4756 /* XCRemoteSwiftPackageReference "TorManager" */,
 			);
 			preferredProjectObjectVersion = 77;
@@ -598,6 +597,8 @@
 					"$(inherited)",
 					"$(SRCROOT)/Reynard/JIT",
 					"$(PROJECT_DIR)/Reynard/JIT",
+					"$(PROJECT_DIR)/Reynard/ThirdParty/idevice",
+					"$(PROJECT_DIR)/Reynard/ThirdParty/ZIPFoundation",
 					"$(PROJECT_DIR)/Reynard/JIT/RPPairing",
 				);
 				MARKETING_VERSION = "$(CURRENT_VERSION)";
@@ -614,6 +615,7 @@
 					"-lgkcodecs",
 					"-lmozinference",
 					"-Wl,-hidden-lidevice_ffi",
+					"-lZIPFoundation",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "$(PRODUCT_BUNDLE_IDENTIFIER_MAIN)";
 				PRODUCT_NAME = "$(APP_DISPLAY_NAME)";
@@ -626,6 +628,7 @@
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INCLUDE_PATHS = "$(inherited) $(PROJECT_DIR)/Reynard/ThirdParty/ZIPFoundation";
 				SWIFT_OBJC_BRIDGING_HEADER = "$(SRCROOT)/Reynard/Bridging/Reynard-Bridging-Header.h";
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
@@ -666,6 +669,8 @@
 					"$(inherited)",
 					"$(SRCROOT)/Reynard/JIT",
 					"$(PROJECT_DIR)/Reynard/JIT",
+					"$(PROJECT_DIR)/Reynard/ThirdParty/idevice",
+					"$(PROJECT_DIR)/Reynard/ThirdParty/ZIPFoundation",
 					"$(PROJECT_DIR)/Reynard/JIT/RPPairing",
 				);
 				MARKETING_VERSION = "$(CURRENT_VERSION)";
@@ -682,6 +687,7 @@
 					"-lgkcodecs",
 					"-lmozinference",
 					"-Wl,-hidden-lidevice_ffi",
+					"-lZIPFoundation",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "$(PRODUCT_BUNDLE_IDENTIFIER_MAIN)";
 				PRODUCT_NAME = "$(APP_DISPLAY_NAME)";
@@ -694,6 +700,7 @@
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INCLUDE_PATHS = "$(inherited) $(PROJECT_DIR)/Reynard/ThirdParty/ZIPFoundation";
 				SWIFT_OBJC_BRIDGING_HEADER = "$(SRCROOT)/Reynard/Bridging/Reynard-Bridging-Header.h";
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
@@ -1155,14 +1162,6 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		0A21DA010000000000000003 /* XCRemoteSwiftPackageReference "ZIPFoundation" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/weichsel/ZIPFoundation.git";
-			requirement = {
-				kind = exactVersion;
-				version = 0.9.20;
-			};
-		};
 		A0015F1530A339AF000C4756 /* XCRemoteSwiftPackageReference "TorManager" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/tladesignz/TorManager";
@@ -1174,11 +1173,6 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		0A21DA010000000000000002 /* ZIPFoundation */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 0A21DA010000000000000003 /* XCRemoteSwiftPackageReference "ZIPFoundation" */;
-			productName = ZIPFoundation;
-		};
 		A0015F1730A33BDC000C4756 /* TorManager-iOS-UI */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = A0015F1530A339AF000C4756 /* XCRemoteSwiftPackageReference "TorManager" */;

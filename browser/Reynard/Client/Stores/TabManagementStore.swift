@@ -146,6 +146,31 @@ final class TabManagementStore {
         }
     }
     
+    func mergeAllWindows() {
+        stateQueue.async {
+            let windows = self.fetchWindowsLocked()
+            guard let firstWindow = windows.first,
+                  self.executeLocked("BEGIN IMMEDIATE TRANSACTION;") else {
+                return
+            }
+            
+            for window in windows.dropFirst() {
+                guard self.moveTabsLocked(fromWindow: window.id, toWindow: firstWindow.id, isPrivate: false),
+                      self.moveTabsLocked(fromWindow: window.id, toWindow: firstWindow.id, isPrivate: true),
+                      self.deleteWindowLocked(window.id) else {
+                    _ = self.executeLocked("ROLLBACK TRANSACTION;")
+                    return
+                }
+            }
+            
+            guard self.linkWindowLocked(firstWindow.id, toSceneID: nil),
+                  self.executeLocked("COMMIT TRANSACTION;") else {
+                _ = self.executeLocked("ROLLBACK TRANSACTION;")
+                return
+            }
+        }
+    }
+    
     func removeWindows(notMatchingSceneIDs sceneIDs: Set<String>, supportsMultipleScenes: Bool) {
         stateQueue.async {
             defer {
@@ -156,16 +181,15 @@ final class TabManagementStore {
             let closedWindows = windows.filter { window in
                 window.sceneID.map { !sceneIDs.contains($0) } ?? false
             }
-            guard !closedWindows.isEmpty else {
+            
+            if windows.count == 1,
+               closedWindows.count == 1,
+               !supportsMultipleScenes || sceneIDs.count <= 1 {
+                _ = self.linkWindowLocked(closedWindows[0].id, toSceneID: sceneIDs.first)
                 return
             }
             
-            let replacesSingleSession = closedWindows.count == 1
-            && sceneIDs.count == 1
-            && (!supportsMultipleScenes || windows.count == 1)
-            if replacesSingleSession,
-               let sceneID = sceneIDs.first {
-                _ = self.linkWindowLocked(closedWindows[0].id, toSceneID: sceneID)
+            guard !closedWindows.isEmpty else {
                 return
             }
             
@@ -730,7 +754,7 @@ final class TabManagementStore {
         return windowID
     }
     
-    private func linkWindowLocked(_ windowID: UUID, toSceneID sceneID: String) -> Bool {
+    private func linkWindowLocked(_ windowID: UUID, toSceneID sceneID: String?) -> Bool {
         guard let statement = prepareStatementLocked("UPDATE windows SET scene_id = ? WHERE id = ?;") else {
             return false
         }
@@ -739,7 +763,7 @@ final class TabManagementStore {
             sqlite3_finalize(statement)
         }
         
-        bind(sceneID, to: statement, at: 1)
+        bindOptional(sceneID, to: statement, at: 1)
         bind(windowID.uuidString, to: statement, at: 2)
         return sqlite3_step(statement) == SQLITE_DONE
     }
@@ -993,6 +1017,28 @@ final class TabManagementStore {
         }
         
         return true
+    }
+    
+    private func moveTabsLocked(fromWindow sourceWindowID: UUID, toWindow targetWindowID: UUID, isPrivate: Bool) -> Bool {
+        guard let statement = prepareStatementLocked(
+            """
+            UPDATE tabs
+            SET window_id = ?1,
+                position = position + (SELECT IFNULL(MAX(position) + 1, 0) FROM tabs WHERE window_id = ?1 AND is_private = ?3)
+            WHERE window_id = ?2 AND is_private = ?3;
+            """
+        ) else {
+            return false
+        }
+        
+        defer {
+            sqlite3_finalize(statement)
+        }
+        
+        bind(targetWindowID.uuidString, to: statement, at: 1)
+        bind(sourceWindowID.uuidString, to: statement, at: 2)
+        sqlite3_bind_int64(statement, 3, isPrivate ? 1 : 0)
+        return sqlite3_step(statement) == SQLITE_DONE
     }
     
     private func insertRecentlyClosedTabLocked(
