@@ -9,7 +9,7 @@
 set -e
 
 # --- Configuration ---
-SDK_ROOT="/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk"
+SDK_ROOT="/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.sdk"
 # The pattern to remove from the TBD files
 PATTERN=", arm64e.x1-ios"
 
