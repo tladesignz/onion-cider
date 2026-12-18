@@ -1,0 +1,30 @@
+diff --cc dom/gamepad/Gamepad.cpp
+index 3848684ea8ec,de5599372ce0..000000000000
+--- a/dom/gamepad/Gamepad.cpp
++++ b/dom/gamepad/Gamepad.cpp
+@@@ -172,16 -176,17 +174,16 @@@ void Gamepad::SyncState(Gamepad* aOther
+      for (uint32_t i = 0; i < mHapticActuators.Length(); ++i) {
+        mHapticActuators[i]->Set(aOther->mHapticActuators[i]);
+      }
+ -  }
+ -  if (StaticPrefs::dom_gamepad_extensions_lightindicator()) {
+ -    for (uint32_t i = 0; i < mLightIndicators.Length(); ++i) {
+ -      mLightIndicators[i]->Set(aOther->mLightIndicators[i]);
+ +
+ +    if (StaticPrefs::dom_gamepad_extensions_lightindicator()) {
+ +      for (uint32_t i = 0; i < mLightIndicators.Length(); ++i) {
+ +        mLightIndicators[i]->Set(aOther->mLightIndicators[i]);
+ +      }
+      }
+ -  }
+ -  if (StaticPrefs::dom_gamepad_extensions_multitouch()) {
+ -    for (uint32_t i = 0; i < mTouchEvents.Length(); ++i) {
+ -      SetTouchEvent(i, aOther->mTouchEvents[i]->GetTouchState());
+ +    if (StaticPrefs::dom_gamepad_extensions_multitouch()) {
+ +      for (uint32_t i = 0; i < mTouchEvents.Length(); ++i) {
+-         mTouchEvents[i]->Set(aOther->mTouchEvents[i]);
+++        SetTouchEvent(i, aOther->mTouchEvents[i]->GetTouchState());
+ +      }
+      }
+    }
+  

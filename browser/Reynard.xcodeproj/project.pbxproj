@@ -185,6 +185,12 @@
 			path = ../tools;
 			sourceTree = SOURCE_ROOT;
 		};
+		A0AF984A30D585DA0007E11C /* patches-tor */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			name = "patches-tor";
+			path = "../patches-tor";
+			sourceTree = SOURCE_ROOT;
+		};
 		A0F106C130A5CF3C00F37AD6 /* .github */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			name = .github;
@@ -244,6 +250,7 @@
 				A0A009E6300A65FC002CCA16 /* LICENSE */,
 				A0A009E7300A65FC002CCA16 /* LICENSE.firefox */,
 				A0A00B62300A65FD002CCA16 /* patches */,
+				A0AF984A30D585DA0007E11C /* patches-tor */,
 				A0A00B63300A65FD002CCA16 /* README.md */,
 				A09779FE30B86C80009B3EF8 /* build-onion-cider-dist.sh */,
 				A0A00B6D300A65FD002CCA16 /* tools */,

@@ -1,0 +1,325 @@
+diff --git a/modules/libpref/init/StaticPrefList.yaml b/modules/libpref/init/StaticPrefList.yaml
+index b13409282af9..b54b78f7b8c8 100644
+--- a/modules/libpref/init/StaticPrefList.yaml
++++ b/modules/libpref/init/StaticPrefList.yaml
+@@ -3414,13 +3414,13 @@
+ # Is LightIndicator API enabled in Gamepad Extension API?
+ - name: dom.gamepad.extensions.lightindicator
+   type: bool
+-  value: false
++  value: @IS_IOS@
+   mirror: always
+ 
+ # Is MultiTouch API enabled in Gamepad Extension API?
+ - name: dom.gamepad.extensions.multitouch
+   type: bool
+-  value: false
++  value: @IS_IOS@
+   mirror: always
+ 
+ # Is Gamepad vibrate haptic feedback function enabled?
+@@ -3763,6 +3763,8 @@
+ #ifdef ANDROID
+   # Bug 1999950: Prelaunch 1 process on Android due to a performance regression.
+   value: 1
++#elif defined(XP_IOS)
++  value: 1
+ #else
+   value: 3
+ #endif
+@@ -3786,7 +3788,7 @@
+ 
+ - name: dom.ipc.processPriorityManager.backgroundPerceivableGracePeriodMS
+   type: uint32_t
+-#if defined(MOZ_WIDGET_ANDROID)
++#if defined(MOZ_WIDGET_ANDROID) || defined(XP_IOS)
+   value: 3000
+ #else
+   value: 0
+@@ -3795,7 +3797,7 @@
+ 
+ - name: dom.ipc.processPriorityManager.backgroundGracePeriodMS
+   type: uint32_t
+-#if defined(MOZ_WIDGET_ANDROID)
++#if defined(MOZ_WIDGET_ANDROID) || defined(XP_IOS)
+   value: 3000
+ #else
+   value: 0
+@@ -4199,7 +4201,7 @@
+ # Enable the Picture-in-Picture API
+ - name: dom.media-pip.enabled
+   type: RelaxedAtomicBool
+-#ifdef ANDROID
++#if defined(XP_IOS) || defined(ANDROID)
+ # Not yet supported on Android (Fenix), so keep it disabled to avoid
+ # webpages successfully feature-detecting an API that fails on use.
+   value: false
+@@ -6152,7 +6154,7 @@
+ # document.createEvent("TouchEvent").
+ - name: dom.w3c_touch_events.legacy_apis.enabled
+   type: bool
+-  value: @IS_ANDROID@
++  value: true
+   mirror: always
+ 
+ # W3C touch events
+@@ -6163,6 +6165,8 @@
+   type: int32_t
+ #if defined(XP_MACOSX)
+   value: 0
++#elif defined(XP_IOS)
++  value: 1
+ #else
+   value: 2
+ #endif
+@@ -6248,7 +6252,7 @@
+ # on aarch64 (Apple Silicon) MacOS.
+ - name: dom.webgpu.enabled
+   type: RelaxedAtomicBool
+-#if defined(XP_WIN) || defined(XP_MACOSX) && defined(MOZ_AARCH64)
++#if defined(XP_WIN) || defined (XP_IOS) || defined(XP_MACOSX) && defined(MOZ_AARCH64)
+   value: true
+ #else
+   value: @IS_EARLY_BETA_OR_EARLIER@
+@@ -6259,7 +6263,7 @@
+ # on a platform that supports the GPU process, else true.
+ - name: dom.webgpu.allow-in-parent
+   type: bool
+-#if defined(XP_WIN) || defined(XP_MACOSX) || defined(ANDROID)
++#if defined(XP_WIN) || defined(XP_MACOSX) || defined(ANDROID) || defined(XP_IOS)
+   value: false
+ #else
+   value: true
+@@ -6269,7 +6273,7 @@
+ # Is support for the Web GPU API enabled on service workers?
+ - name: dom.webgpu.service-workers.enabled
+   type: RelaxedAtomicBool
+-#if defined(XP_WIN) || defined(XP_MACOSX) && defined(MOZ_AARCH64)
++#if defined(XP_WIN) || defined(XP_IOS) || defined(XP_MACOSX) && defined(MOZ_AARCH64)
+   value: true
+ #else
+   value: @IS_EARLY_BETA_OR_EARLIER@
+@@ -6296,7 +6300,7 @@
+ 
+ - name: dom.webgpu.allow-present-without-readback
+   type: RelaxedAtomicBool
+-#if defined(XP_WIN) || defined(XP_MACOSX) || defined(XP_LINUX) && !defined(ANDROID)
++#if defined(XP_WIN) || defined(XP_MACOSX) || defined(XP_IOS) || defined(XP_LINUX) && !defined(ANDROID)
+   value: true
+ #else
+   value: false
+@@ -6306,7 +6310,7 @@
+ # Whether WebGPU's GPUExternalTexture API is enabled.
+ - name: dom.webgpu.external-texture.enabled
+   type: bool
+-#if defined(XP_WIN) || defined(XP_MACOSX)
++#if defined(XP_WIN) || defined(XP_MACOSX) || defined(XP_IOS)
+   value: true
+ #else
+   value: false
+@@ -6528,7 +6532,7 @@
+ # Whether we should suspend inactive tabs or not
+ - name: dom.suspend_inactive.enabled
+   type: bool
+-  value: @IS_ANDROID@
++  value: @IS_MOBILE@
+   mirror: always
+ 
+ # The following three prefs control the maximum script run time before slow
+@@ -6830,7 +6834,7 @@
+ # or the parent/main process (false)
+ - name: extensions.webextensions.remote
+   type: RelaxedAtomicBool
+-  value: false
++  value: true
+   mirror: always
+ 
+ # Whether to expose the MockExtensionAPI test interface in tests.
+@@ -7445,6 +7449,8 @@
+   type: bool
+ #if defined(XP_MACOSX) || defined(XP_LINUX) && !defined(ANDROID)
+   value: true
++#elif defined(MOZ_WIDGET_UIKIT)
++  value: true
+ #elif defined(MOZ_WIDGET_ANDROID)
+   value: true
+ #elif defined(XP_WIN)
+@@ -7456,7 +7462,7 @@
+ 
+ - name: gfx.canvas.accelerated.allow-in-parent
+   type: bool
+-#if defined(XP_WIN) || defined(XP_MACOSX) || defined(ANDROID)
++#if defined(XP_WIN) || defined(XP_MACOSX) || defined(ANDROID) || defined(XP_IOS)
+   value: false
+ #else
+   value: true
+@@ -7775,6 +7781,8 @@
+     type: RelaxedAtomicBool
+ #if defined(MOZ_AARCH64) && defined(XP_MACOSX)
+     value: true
++#elif defined(XP_IOS)
++    value: true
+ #else
+     value: false
+ #endif
+@@ -10528,7 +10536,7 @@
+ # or executable but never both at the same time. OpenBSD defaults to W^X.
+ - name: javascript.options.content_process_write_protect_code
+   type: bool
+-#if defined(XP_OPENBSD)
++#if defined(XP_IOS) || defined(XP_OPENBSD)
+   value: true
+ #else
+   value: false
+@@ -10690,7 +10698,9 @@
+ 
+ - name: layers.gpu-process.enabled
+   type: bool
+-#if defined(XP_WIN) || defined(MOZ_WIDGET_ANDROID) || defined(XP_MACOSX)
++# Enable GPU process by default on iOS so Rendering launches in a
++# dedicated NSExtension child process.
++#if defined(XP_WIN) || defined(MOZ_WIDGET_ANDROID) || defined(XP_MACOSX) || defined(XP_IOS)
+   value: true
+ #elif defined(MOZ_X11)
+   value: false  # we'd like this to be @IS_NIGHTLY_BUILD@, see Bug 1927058
+@@ -10911,7 +10921,7 @@
+ 
+ - name: layout.accessiblecaret.margin-left
+   type: float
+-  value: -18.5f
++  value: -17.0f
+   mirror: always
+ 
+ - name: layout.accessiblecaret.transition-duration
+@@ -12499,7 +12509,7 @@
+ - name: media.cubeb.sandbox
+   type: bool
+   mirror: always
+-#if defined(XP_LINUX) || defined(XP_WIN) || defined(XP_MACOSX)
++#if defined(XP_LINUX) || defined(XP_WIN) || defined(XP_MACOSX) || defined(XP_IOS)
+   value: true
+ #else
+   value: false
+@@ -12919,7 +12929,7 @@
+   type: RelaxedAtomicBool
+ #if defined(XP_WIN)
+   value: true
+-#elif defined(XP_MACOSX)
++#elif defined(XP_MACOSX) || defined(XP_IOS)
+   value: true
+ #elif defined(XP_LINUX) && !defined(ANDROID)
+   value: true
+@@ -12965,6 +12975,8 @@
+   value: true
+ #elif defined(XP_MACOSX)
+   value: true
++#elif defined(XP_IOS)
++  value: true
+ #elif defined(XP_LINUX) && !defined(ANDROID)
+   value: true
+ #elif defined(XP_FREEBSD)
+@@ -12998,6 +13010,8 @@
+   value: true
+ #elif defined(XP_MACOSX)
+   value: true
++#elif defined(XP_IOS)
++  value: true
+ #elif defined(XP_LINUX) && !defined(ANDROID)
+   value: true
+ #elif defined(XP_FREEBSD)
+@@ -13017,6 +13031,8 @@
+   value: true
+ #elif defined(XP_MACOSX)
+   value: true
++#elif defined(XP_IOS)
++  value: true
+ #elif defined(XP_LINUX) && !defined(ANDROID)
+   value: true
+ #elif defined(XP_FREEBSD)
+@@ -13036,6 +13052,8 @@
+   value: true
+ #elif defined(XP_MACOSX)
+   value: true
++#elif defined(XP_IOS)
++  value: true
+ #elif defined(XP_LINUX) && !defined(ANDROID)
+   value: true
+ #elif defined(XP_FREEBSD)
+@@ -13055,6 +13073,8 @@
+   value: true
+ #elif defined(XP_MACOSX)
+   value: true
++#elif defined(XP_IOS)
++  value: true
+ #elif defined(XP_LINUX) && !defined(ANDROID)
+   value: true
+ #elif defined(XP_FREEBSD)
+@@ -13083,6 +13103,8 @@
+   value: true
+ #elif defined(XP_MACOSX)
+   value: true
++#elif defined(XP_IOS)
++  value: true
+ #elif defined(XP_LINUX) || defined(ANDROID)
+   value: true
+ #elif defined(XP_FREEBSD)
+@@ -13146,7 +13168,7 @@
+ #ifdef MOZ_FFMPEG
+ -   name: media.ffmpeg.enabled
+     type: RelaxedAtomicBool
+-  #if defined(XP_MACOSX)
++  #if defined(XP_MACOSX) || defined(XP_IOS)
+     value: false
+   #else
+     value: true
+@@ -20057,7 +20079,7 @@
+ # If the service is available, set threads to low-power mode when in the background.
+ - name: threads.use_low_power.enabled
+   type: RelaxedAtomicBool
+-#ifdef XP_MACOSX
++#if defined(XP_MACOSX) || defined(XP_IOS)
+   value: true
+ #else
+   value: @IS_NIGHTLY_BUILD@
+@@ -20234,7 +20256,7 @@
+ # Use 17 for Ctrl, 18 for Alt, 91 or 224 for Meta, 0 for none.
+ - name: ui.key.accelKey
+   type: uint32_t
+-#ifdef XP_MACOSX
++#if defined(XP_MACOSX) || defined(XP_IOS)
+   value: 224
+ #else
+   value: 17
+@@ -20684,7 +20706,7 @@
+ 
+ - name: webgl.disable-angle
+   type: RelaxedAtomicBool
+-#if defined(XP_WIN) || defined(XP_MACOSX)
++#if defined(XP_WIN) || defined(XP_MACOSX) || defined(XP_IOS)
+   value: false
+ #else
+   value: true
+@@ -20873,7 +20895,7 @@
+ # on a platform that supports the GPU process, else true.
+ - name: webgl.allow-in-parent
+   type: bool
+-#if defined(XP_WIN) || defined(XP_MACOSX) || defined(ANDROID)
++#if defined(XP_WIN) || defined(XP_MACOSX) || defined(ANDROID) || defined(XP_IOS)
+   value: false
+ #else
+   value: true
+@@ -21850,6 +21872,14 @@
+   mirror: always
+ #endif
+ 
++#ifdef XP_IOS
++# Whether fullscreen videos play in the native AVKit player.
++- name: widget.uikit.video.native_player
++  type: bool
++  value: true
++  mirror: once
++#endif
++
+ #---------------------------------------------------------------------------
+ # Prefs starting with "zoom."
+ #---------------------------------------------------------------------------
