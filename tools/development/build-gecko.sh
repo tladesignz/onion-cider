@@ -8,15 +8,22 @@ FIREFOX_DIR="$ROOT_DIR/engine/firefox"
 
 TARGET="aarch64-apple-ios"
 DISABLE_JEMALLOC=false
-SCCACHE_BIN="${SCCACHE_PATH:-$(command -v sccache)}"
+USE_SCCACHE=false
 
 for arg in "$@"; do
 	case "$arg" in
+		--use-sccache)
+			USE_SCCACHE=true
+			;;
 		--disable-jemalloc)
 			DISABLE_JEMALLOC=true
 			;;
 	esac
 done
+
+if [ "$USE_SCCACHE" = true ]; then
+	SCCACHE_BIN="${SCCACHE_PATH:-$(command -v sccache)}"
+fi
 
 cd "$ROOT_DIR"
 
@@ -41,9 +48,12 @@ fi
 	echo "ac_add_options --disable-debug"
 	echo "ac_add_options --disable-tests"
 	echo "ac_add_options --enable-bootstrap"
-	echo "ac_add_options --with-ccache=$SCCACHE_BIN"
 
-	echo "mk_add_options 'export RUSTC_WRAPPER=$SCCACHE_BIN'"
+	if [ "$USE_SCCACHE" = true ]; then
+		echo "ac_add_options --with-ccache=$SCCACHE_BIN"
+		echo "mk_add_options 'export RUSTC_WRAPPER=$SCCACHE_BIN'"
+	fi
+
 	echo "mk_add_options AUTOCLOBBER=1"
 
 	if [ "$DISABLE_JEMALLOC" = true ]; then
