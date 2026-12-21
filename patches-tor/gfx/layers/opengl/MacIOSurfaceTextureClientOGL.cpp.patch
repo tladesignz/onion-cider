@@ -1,5 +1,5 @@
 diff --git a/gfx/layers/opengl/MacIOSurfaceTextureClientOGL.cpp b/gfx/layers/opengl/MacIOSurfaceTextureClientOGL.cpp
-index 70e9754a8133..b6f45e460519 100644
+index 70e9754a81..b6f45e4605 100644
 --- a/gfx/layers/opengl/MacIOSurfaceTextureClientOGL.cpp
 +++ b/gfx/layers/opengl/MacIOSurfaceTextureClientOGL.cpp
 @@ -7,6 +7,7 @@

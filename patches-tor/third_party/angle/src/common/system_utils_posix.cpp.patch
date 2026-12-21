@@ -1,5 +1,5 @@
 diff --git a/third_party/angle/src/common/system_utils_posix.cpp b/third_party/angle/src/common/system_utils_posix.cpp
-index 7b0b868e31a0..07df213a0d5a 100644
+index 7b0b868e31..07df213a0d 100644
 --- a/third_party/angle/src/common/system_utils_posix.cpp
 +++ b/third_party/angle/src/common/system_utils_posix.cpp
 @@ -198,10 +198,7 @@ void *OpenSystemLibraryWithExtensionAndGetError(const char *libraryName,

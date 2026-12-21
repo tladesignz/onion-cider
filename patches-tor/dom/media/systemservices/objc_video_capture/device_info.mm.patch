@@ -1,5 +1,5 @@
 diff --git a/dom/media/systemservices/objc_video_capture/device_info.mm b/dom/media/systemservices/objc_video_capture/device_info.mm
-index 115c822a2493..38e3e4b01412 100644
+index 115c822a24..38e3e4b014 100644
 --- a/dom/media/systemservices/objc_video_capture/device_info.mm
 +++ b/dom/media/systemservices/objc_video_capture/device_info.mm
 @@ -38,10 +38,14 @@

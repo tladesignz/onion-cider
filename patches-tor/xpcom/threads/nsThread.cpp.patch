@@ -1,5 +1,5 @@
 diff --git a/xpcom/threads/nsThread.cpp b/xpcom/threads/nsThread.cpp
-index 8aa38b819090..7b8b9aa03d18 100644
+index 8aa38b8190..7b8b9aa03d 100644
 --- a/xpcom/threads/nsThread.cpp
 +++ b/xpcom/threads/nsThread.cpp
 @@ -86,10 +86,15 @@ using GetCurrentThreadStackLimitsFn = void(WINAPI*)(PULONG_PTR LowLimit,

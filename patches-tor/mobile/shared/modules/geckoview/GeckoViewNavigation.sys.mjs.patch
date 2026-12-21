@@ -1,5 +1,5 @@
 diff --git a/mobile/shared/modules/geckoview/GeckoViewNavigation.sys.mjs b/mobile/shared/modules/geckoview/GeckoViewNavigation.sys.mjs
-index f13150bc961c..e8881eb48065 100644
+index f13150bc96..e8881eb480 100644
 --- a/mobile/shared/modules/geckoview/GeckoViewNavigation.sys.mjs
 +++ b/mobile/shared/modules/geckoview/GeckoViewNavigation.sys.mjs
 @@ -41,7 +41,7 @@ const createReferrerInfo = aReferrer => {

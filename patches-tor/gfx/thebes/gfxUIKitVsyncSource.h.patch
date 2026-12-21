@@ -1,6 +1,6 @@
 diff --git a/gfx/thebes/gfxUIKitVsyncSource.h b/gfx/thebes/gfxUIKitVsyncSource.h
 new file mode 100644
-index 000000000000..b823b3174411
+index 0000000000..b823b31744
 --- /dev/null
 +++ b/gfx/thebes/gfxUIKitVsyncSource.h
 @@ -0,0 +1,21 @@

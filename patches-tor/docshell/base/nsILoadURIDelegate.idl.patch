@@ -1,5 +1,5 @@
 diff --git a/docshell/base/nsILoadURIDelegate.idl b/docshell/base/nsILoadURIDelegate.idl
-index c253ccaaf8a1..f4dcda36c410 100644
+index c253ccaaf8..f4dcda36c4 100644
 --- a/docshell/base/nsILoadURIDelegate.idl
 +++ b/docshell/base/nsILoadURIDelegate.idl
 @@ -15,9 +15,20 @@ interface nsIPrincipal;

@@ -1,6 +1,6 @@
 diff --git a/mobile/shared/modules/geckoview/FormFieldClassifier.sys.mjs b/mobile/shared/modules/geckoview/FormFieldClassifier.sys.mjs
 new file mode 100644
-index 000000000000..a23b41fc1128
+index 0000000000..a23b41fc11
 --- /dev/null
 +++ b/mobile/shared/modules/geckoview/FormFieldClassifier.sys.mjs
 @@ -0,0 +1,1317 @@

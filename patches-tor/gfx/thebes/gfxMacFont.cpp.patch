@@ -1,5 +1,5 @@
 diff --git a/gfx/thebes/gfxMacFont.cpp b/gfx/thebes/gfxMacFont.cpp
-index 5b682b1baa7e..6fc171416449 100644
+index 5b682b1baa..6fc1714164 100644
 --- a/gfx/thebes/gfxMacFont.cpp
 +++ b/gfx/thebes/gfxMacFont.cpp
 @@ -25,6 +25,14 @@

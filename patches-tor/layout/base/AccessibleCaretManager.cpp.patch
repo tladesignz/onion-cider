@@ -1,5 +1,5 @@
 diff --git a/layout/base/AccessibleCaretManager.cpp b/layout/base/AccessibleCaretManager.cpp
-index 930c537ab5d1..7e7363beb838 100644
+index 930c537ab5..7e7363beb8 100644
 --- a/layout/base/AccessibleCaretManager.cpp
 +++ b/layout/base/AccessibleCaretManager.cpp
 @@ -246,6 +246,9 @@ void AccessibleCaretManager::UpdateCaretsForCursorMode(

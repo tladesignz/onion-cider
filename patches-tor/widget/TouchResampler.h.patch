@@ -1,5 +1,5 @@
 diff --git a/widget/TouchResampler.h b/widget/TouchResampler.h
-index 4cabf06ff115..0ded5b7184d5 100644
+index 4cabf06ff1..0ded5b7184 100644
 --- a/widget/TouchResampler.h
 +++ b/widget/TouchResampler.h
 @@ -84,6 +84,8 @@ class TouchResampler final {

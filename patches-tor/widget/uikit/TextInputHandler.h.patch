@@ -1,5 +1,5 @@
 diff --git a/widget/uikit/TextInputHandler.h b/widget/uikit/TextInputHandler.h
-index 5073da48f88c..0ebbbfe54c2b 100644
+index 5073da48f8..0ebbbfe54c 100644
 --- a/widget/uikit/TextInputHandler.h
 +++ b/widget/uikit/TextInputHandler.h
 @@ -8,13 +8,20 @@

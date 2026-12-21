@@ -1,5 +1,5 @@
 diff --git a/xpcom/threads/nsIThread.idl b/xpcom/threads/nsIThread.idl
-index 442b025029cb..67f04988a02d 100644
+index 442b025029..67f04988a0 100644
 --- a/xpcom/threads/nsIThread.idl
 +++ b/xpcom/threads/nsIThread.idl
 @@ -49,7 +49,7 @@ interface nsIThread : nsISerialEventTarget

@@ -1,5 +1,5 @@
 diff --git a/widget/TouchResampler.cpp b/widget/TouchResampler.cpp
-index 990eb532f24f..86406d1fd3e7 100644
+index 990eb532f2..86406d1fd3 100644
 --- a/widget/TouchResampler.cpp
 +++ b/widget/TouchResampler.cpp
 @@ -24,6 +24,11 @@ namespace widget {

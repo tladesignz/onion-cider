@@ -1,5 +1,5 @@
 diff --git a/gfx/wgpu_bindings/src/server.rs b/gfx/wgpu_bindings/src/server.rs
-index bd8bde63d683..a2037f8ff342 100644
+index bd8bde63d6..a2037f8ff3 100644
 --- a/gfx/wgpu_bindings/src/server.rs
 +++ b/gfx/wgpu_bindings/src/server.rs
 @@ -72,7 +72,12 @@ const MAX_TEXTURE_EXTENT: u32 = i16::MAX as u32;

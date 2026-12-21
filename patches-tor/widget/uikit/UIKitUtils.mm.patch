@@ -1,5 +1,5 @@
 diff --git a/widget/uikit/UIKitUtils.mm b/widget/uikit/UIKitUtils.mm
-index 3c259b196fdd..5c8b81a47f08 100644
+index 3c259b196f..5c8b81a47f 100644
 --- a/widget/uikit/UIKitUtils.mm
 +++ b/widget/uikit/UIKitUtils.mm
 @@ -11,7 +11,7 @@

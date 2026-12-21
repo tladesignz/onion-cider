@@ -1,6 +1,6 @@
 diff --git a/widget/uikit/CompositorWidgetChild.h b/widget/uikit/CompositorWidgetChild.h
 new file mode 100644
-index 000000000000..ff24f0a7b507
+index 0000000000..ff24f0a7b5
 --- /dev/null
 +++ b/widget/uikit/CompositorWidgetChild.h
 @@ -0,0 +1,45 @@

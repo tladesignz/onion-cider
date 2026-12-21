@@ -1,6 +1,6 @@
 diff --git a/widget/uikit/GeckoVideoFullscreenSupport.h b/widget/uikit/GeckoVideoFullscreenSupport.h
 new file mode 100644
-index 000000000000..513e87d2c316
+index 0000000000..513e87d2c3
 --- /dev/null
 +++ b/widget/uikit/GeckoVideoFullscreenSupport.h
 @@ -0,0 +1,22 @@

@@ -1,5 +1,5 @@
 diff --git a/mobile/android/android-components/components/feature/readerview/src/main/assets/extensions/readerview/readerview.css b/mobile/android/android-components/components/feature/readerview/src/main/assets/extensions/readerview/readerview.css
-index d058e1206108..322af6e1ecd5 100644
+index d058e12061..322af6e1ec 100644
 --- a/mobile/android/android-components/components/feature/readerview/src/main/assets/extensions/readerview/readerview.css
 +++ b/mobile/android/android-components/components/feature/readerview/src/main/assets/extensions/readerview/readerview.css
 @@ -39,11 +39,11 @@

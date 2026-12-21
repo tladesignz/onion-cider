@@ -1,5 +1,5 @@
 diff --git a/gfx/layers/apz/src/WRHitTester.cpp b/gfx/layers/apz/src/WRHitTester.cpp
-index c3ce7dd54ed9..18b2cf77dc00 100644
+index c3ce7dd54e..18b2cf77dc 100644
 --- a/gfx/layers/apz/src/WRHitTester.cpp
 +++ b/gfx/layers/apz/src/WRHitTester.cpp
 @@ -91,6 +91,7 @@ IAPZHitTester::HitTestResult WRHitTester::GetAPZCAtPoint(

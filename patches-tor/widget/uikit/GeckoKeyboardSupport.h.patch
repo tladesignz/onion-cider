@@ -1,6 +1,6 @@
 diff --git a/widget/uikit/GeckoKeyboardSupport.h b/widget/uikit/GeckoKeyboardSupport.h
 new file mode 100644
-index 000000000000..ad49c6ad800f
+index 0000000000..ad49c6ad80
 --- /dev/null
 +++ b/widget/uikit/GeckoKeyboardSupport.h
 @@ -0,0 +1,141 @@

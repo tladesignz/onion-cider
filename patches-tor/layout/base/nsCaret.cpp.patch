@@ -1,5 +1,5 @@
 diff --git a/layout/base/nsCaret.cpp b/layout/base/nsCaret.cpp
-index e61e4ba19c87..6a62c3984934 100644
+index e61e4ba19c..6a62c39849 100644
 --- a/layout/base/nsCaret.cpp
 +++ b/layout/base/nsCaret.cpp
 @@ -16,6 +16,7 @@

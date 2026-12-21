@@ -1,5 +1,5 @@
 diff --git a/gfx/layers/composite/GPUVideoTextureHost.h b/gfx/layers/composite/GPUVideoTextureHost.h
-index 1fb7d286fca9..2f57325fe773 100644
+index 1fb7d286fc..2f57325fe7 100644
 --- a/gfx/layers/composite/GPUVideoTextureHost.h
 +++ b/gfx/layers/composite/GPUVideoTextureHost.h
 @@ -70,6 +70,8 @@ class GPUVideoTextureHost final : public TextureHost {

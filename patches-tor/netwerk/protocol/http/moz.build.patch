@@ -1,8 +1,8 @@
 diff --git a/netwerk/protocol/http/moz.build b/netwerk/protocol/http/moz.build
-index d98ebf3cbc69..bf8c02a6bde4 100644
+index b72361e28b..2ab99fdd99 100644
 --- a/netwerk/protocol/http/moz.build
 +++ b/netwerk/protocol/http/moz.build
-@@ -190,6 +190,13 @@ if CONFIG["TARGET_OS"] == "OSX":
+@@ -209,6 +209,13 @@ if CONFIG["TARGET_OS"] == "OSX":
      OS_LIBS += [
          "-framework AuthenticationServices",
      ]

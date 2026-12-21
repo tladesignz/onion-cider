@@ -1,5 +1,5 @@
 diff --git a/media/libcubeb/src/cubeb_audiounit.cpp b/media/libcubeb/src/cubeb_audiounit.cpp
-index d1a217687acd..143b6914d1cf 100644
+index d1a217687a..143b6914d1 100644
 --- a/media/libcubeb/src/cubeb_audiounit.cpp
 +++ b/media/libcubeb/src/cubeb_audiounit.cpp
 @@ -30,6 +30,9 @@

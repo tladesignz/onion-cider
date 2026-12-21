@@ -1,5 +1,5 @@
 diff --git a/editor/libeditor/EditAction.h b/editor/libeditor/EditAction.h
-index cccdcbfa6d48..5b4129efc62d 100644
+index cccdcbfa6d..5b4129efc6 100644
 --- a/editor/libeditor/EditAction.h
 +++ b/editor/libeditor/EditAction.h
 @@ -69,6 +69,9 @@ enum class EditAction {

@@ -1,5 +1,5 @@
 diff --git a/gfx/layers/ipc/WebRenderMessages.ipdlh b/gfx/layers/ipc/WebRenderMessages.ipdlh
-index 5902fad97178..7ab53b6fbc80 100644
+index 5902fad971..7ab53b6fbc 100644
 --- a/gfx/layers/ipc/WebRenderMessages.ipdlh
 +++ b/gfx/layers/ipc/WebRenderMessages.ipdlh
 @@ -170,6 +170,8 @@ struct OpAddRawFont {

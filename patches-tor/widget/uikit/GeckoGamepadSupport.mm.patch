@@ -1,6 +1,6 @@
 diff --git a/widget/uikit/GeckoGamepadSupport.mm b/widget/uikit/GeckoGamepadSupport.mm
 new file mode 100644
-index 000000000000..962b3967a970
+index 0000000000..962b3967a9
 --- /dev/null
 +++ b/widget/uikit/GeckoGamepadSupport.mm
 @@ -0,0 +1,1040 @@

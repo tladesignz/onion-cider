@@ -1,5 +1,5 @@
 diff --git a/dom/gamepad/GamepadPoseState.h b/dom/gamepad/GamepadPoseState.h
-index 62ad953c62b6..378f18cbdf89 100644
+index 62ad953c62..378f18cbdf 100644
 --- a/dom/gamepad/GamepadPoseState.h
 +++ b/dom/gamepad/GamepadPoseState.h
 @@ -6,8 +6,8 @@

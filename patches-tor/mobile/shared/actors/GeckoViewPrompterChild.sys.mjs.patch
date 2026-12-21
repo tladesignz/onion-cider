@@ -1,5 +1,5 @@
 diff --git a/mobile/shared/actors/GeckoViewPrompterChild.sys.mjs b/mobile/shared/actors/GeckoViewPrompterChild.sys.mjs
-index dcb397c62cc4..a7528aa51e5c 100644
+index dcb397c62c..a7528aa51e 100644
 --- a/mobile/shared/actors/GeckoViewPrompterChild.sys.mjs
 +++ b/mobile/shared/actors/GeckoViewPrompterChild.sys.mjs
 @@ -56,6 +56,26 @@ export class GeckoViewPrompterChild extends GeckoViewActorChild {

@@ -1,5 +1,5 @@
 diff --git a/layout/base/TouchManager.cpp b/layout/base/TouchManager.cpp
-index f74a666e3596..268de695bef9 100644
+index f74a666e35..268de695be 100644
 --- a/layout/base/TouchManager.cpp
 +++ b/layout/base/TouchManager.cpp
 @@ -148,6 +148,10 @@ nsIFrame* TouchManager::SetupTarget(WidgetTouchEvent* aEvent,

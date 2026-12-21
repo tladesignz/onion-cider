@@ -1,5 +1,5 @@
 diff --git a/gfx/ipc/GPUParent.h b/gfx/ipc/GPUParent.h
-index 0f839151cdee..5b9561590e68 100644
+index 0f839151cd..5b9561590e 100644
 --- a/gfx/ipc/GPUParent.h
 +++ b/gfx/ipc/GPUParent.h
 @@ -78,6 +78,9 @@ class GPUParent final : public PGPUParent {

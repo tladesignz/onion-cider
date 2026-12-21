@@ -1,8 +1,8 @@
 diff --git a/layout/painting/nsCSSRendering.cpp b/layout/painting/nsCSSRendering.cpp
-index 1048e410886a..508efe83ad4e 100644
+index 3d676fd401..1d903f2c9d 100644
 --- a/layout/painting/nsCSSRendering.cpp
 +++ b/layout/painting/nsCSSRendering.cpp
-@@ -2956,11 +2956,11 @@ nsRect nsCSSRendering::ComputeImageLayerPositioningArea(
+@@ -2818,11 +2818,11 @@ nsRect nsCSSRendering::ComputeImageLayerPositioningArea(
        }
  
        // If we have the dynamic toolbar, we need to expand the image area to

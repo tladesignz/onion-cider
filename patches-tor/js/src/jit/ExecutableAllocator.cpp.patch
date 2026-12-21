@@ -1,5 +1,5 @@
 diff --git a/js/src/jit/ExecutableAllocator.cpp b/js/src/jit/ExecutableAllocator.cpp
-index 340a63964b52..ee200a38c86b 100644
+index 340a63964b..ee200a38c8 100644
 --- a/js/src/jit/ExecutableAllocator.cpp
 +++ b/js/src/jit/ExecutableAllocator.cpp
 @@ -24,6 +24,7 @@

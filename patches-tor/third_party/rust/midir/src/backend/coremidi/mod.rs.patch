@@ -1,5 +1,5 @@
 diff --git a/third_party/rust/midir/src/backend/coremidi/mod.rs b/third_party/rust/midir/src/backend/coremidi/mod.rs
-index 7c60bfdf902a..07c12349b10d 100644
+index 7c60bfdf90..07c12349b1 100644
 --- a/third_party/rust/midir/src/backend/coremidi/mod.rs
 +++ b/third_party/rust/midir/src/backend/coremidi/mod.rs
 @@ -5,6 +5,7 @@ use crate::{Ignore, MidiMessage};

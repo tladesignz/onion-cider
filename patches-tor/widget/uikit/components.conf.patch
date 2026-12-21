@@ -1,5 +1,5 @@
 diff --git a/widget/uikit/components.conf b/widget/uikit/components.conf
-index 452a255c7c70..437211c4bbb2 100644
+index 385ba2f786..fe19cceb39 100644
 --- a/widget/uikit/components.conf
 +++ b/widget/uikit/components.conf
 @@ -8,6 +8,13 @@ InitFunc = 'nsWidgetUIKitModuleCtor'

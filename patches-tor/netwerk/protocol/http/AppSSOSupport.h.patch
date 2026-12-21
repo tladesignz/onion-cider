@@ -1,6 +1,6 @@
 diff --git a/netwerk/protocol/http/AppSSOSupport.h b/netwerk/protocol/http/AppSSOSupport.h
 new file mode 100644
-index 000000000000..aa4f12b575c1
+index 0000000000..aa4f12b575
 --- /dev/null
 +++ b/netwerk/protocol/http/AppSSOSupport.h
 @@ -0,0 +1,37 @@

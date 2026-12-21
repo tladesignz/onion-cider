@@ -1,5 +1,5 @@
 diff --git a/gfx/ipc/RemoteCompositorSession.cpp b/gfx/ipc/RemoteCompositorSession.cpp
-index 2a6c971e9460..14ab05f2d220 100644
+index 2a6c971e94..14ab05f2d2 100644
 --- a/gfx/ipc/RemoteCompositorSession.cpp
 +++ b/gfx/ipc/RemoteCompositorSession.cpp
 @@ -12,9 +12,9 @@

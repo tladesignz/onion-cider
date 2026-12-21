@@ -1,5 +1,5 @@
 diff --git a/widget/uikit/EventDispatcher.mm b/widget/uikit/EventDispatcher.mm
-index db8380bd78c2..30f1a1dec1ad 100644
+index db8380bd78..30f1a1dec1 100644
 --- a/widget/uikit/EventDispatcher.mm
 +++ b/widget/uikit/EventDispatcher.mm
 @@ -6,6 +6,7 @@

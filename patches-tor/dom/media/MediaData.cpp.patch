@@ -1,5 +1,5 @@
 diff --git a/dom/media/MediaData.cpp b/dom/media/MediaData.cpp
-index 286c43d14454..6ac7c045a26c 100644
+index 286c43d144..6ac7c045a2 100644
 --- a/dom/media/MediaData.cpp
 +++ b/dom/media/MediaData.cpp
 @@ -26,7 +26,7 @@

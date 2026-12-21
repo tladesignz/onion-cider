@@ -1,5 +1,5 @@
 diff --git a/mobile/shared/actors/LoadURIDelegateChild.sys.mjs b/mobile/shared/actors/LoadURIDelegateChild.sys.mjs
-index 8a22300f297c..5042a0a50098 100644
+index 8a22300f29..5042a0a500 100644
 --- a/mobile/shared/actors/LoadURIDelegateChild.sys.mjs
 +++ b/mobile/shared/actors/LoadURIDelegateChild.sys.mjs
 @@ -12,6 +12,47 @@ ChromeUtils.defineESModuleGetters(lazy, {

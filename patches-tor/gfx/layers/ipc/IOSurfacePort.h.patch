@@ -1,5 +1,5 @@
 diff --git a/gfx/layers/ipc/IOSurfacePort.h b/gfx/layers/ipc/IOSurfacePort.h
-index 6216a14b2b6f..ea952e84c881 100644
+index 6216a14b2b..ea952e84c8 100644
 --- a/gfx/layers/ipc/IOSurfacePort.h
 +++ b/gfx/layers/ipc/IOSurfacePort.h
 @@ -33,6 +33,13 @@ struct IOSurfacePort {

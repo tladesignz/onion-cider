@@ -1,5 +1,5 @@
 diff --git a/dom/media/webrtc/transport/third_party/nICEr/src/stun/addrs-bsd.cpp b/dom/media/webrtc/transport/third_party/nICEr/src/stun/addrs-bsd.cpp
-index ec2d084445be..7e8dfbb4a946 100644
+index ec2d084445..7e8dfbb4a9 100644
 --- a/dom/media/webrtc/transport/third_party/nICEr/src/stun/addrs-bsd.cpp
 +++ b/dom/media/webrtc/transport/third_party/nICEr/src/stun/addrs-bsd.cpp
 @@ -3,26 +3,25 @@

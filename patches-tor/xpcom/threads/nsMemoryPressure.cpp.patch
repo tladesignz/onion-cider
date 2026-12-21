@@ -1,5 +1,5 @@
 diff --git a/xpcom/threads/nsMemoryPressure.cpp b/xpcom/threads/nsMemoryPressure.cpp
-index aab884433313..c52b29937a45 100644
+index aab8844333..c52b29937a 100644
 --- a/xpcom/threads/nsMemoryPressure.cpp
 +++ b/xpcom/threads/nsMemoryPressure.cpp
 @@ -32,8 +32,10 @@ void NS_NotifyOfEventualMemoryPressure(MemoryPressureState aState) {

@@ -1,5 +1,5 @@
 diff --git a/gfx/2d/UnscaledFontMac.h b/gfx/2d/UnscaledFontMac.h
-index 682e71c2b27b..3065179183e2 100644
+index 682e71c2b2..3065179183 100644
 --- a/gfx/2d/UnscaledFontMac.h
 +++ b/gfx/2d/UnscaledFontMac.h
 @@ -24,9 +24,15 @@ class UnscaledFontMac final : public UnscaledFont {

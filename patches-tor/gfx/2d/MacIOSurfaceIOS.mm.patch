@@ -1,6 +1,6 @@
 diff --git a/gfx/2d/MacIOSurfaceIOS.mm b/gfx/2d/MacIOSurfaceIOS.mm
 new file mode 100644
-index 000000000000..e485bc59777b
+index 0000000000..e485bc5977
 --- /dev/null
 +++ b/gfx/2d/MacIOSurfaceIOS.mm
 @@ -0,0 +1,37 @@

@@ -1,5 +1,5 @@
 diff --git a/ipc/chromium/src/base/message_pump_kqueue.cc b/ipc/chromium/src/base/message_pump_kqueue.cc
-index 7159a223f4b0..83fd22a0422d 100644
+index 7159a223f4..83fd22a042 100644
 --- a/ipc/chromium/src/base/message_pump_kqueue.cc
 +++ b/ipc/chromium/src/base/message_pump_kqueue.cc
 @@ -6,10 +6,6 @@

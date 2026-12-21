@@ -1,6 +1,6 @@
 diff --git a/dom/media/systemservices/objc_video_capture/capture_access.mm b/dom/media/systemservices/objc_video_capture/capture_access.mm
 new file mode 100644
-index 000000000000..a5f1f77db87a
+index 0000000000..a5f1f77db8
 --- /dev/null
 +++ b/dom/media/systemservices/objc_video_capture/capture_access.mm
 @@ -0,0 +1,110 @@

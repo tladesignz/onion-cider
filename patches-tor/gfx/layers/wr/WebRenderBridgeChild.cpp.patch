@@ -1,5 +1,5 @@
 diff --git a/gfx/layers/wr/WebRenderBridgeChild.cpp b/gfx/layers/wr/WebRenderBridgeChild.cpp
-index bb95e3c7765f..01fa85de1b98 100644
+index 9c4e22deec..4ae46a16f7 100644
 --- a/gfx/layers/wr/WebRenderBridgeChild.cpp
 +++ b/gfx/layers/wr/WebRenderBridgeChild.cpp
 @@ -224,6 +224,8 @@ struct FontFileDataSink {

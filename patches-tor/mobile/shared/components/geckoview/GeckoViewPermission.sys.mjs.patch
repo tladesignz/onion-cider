@@ -1,5 +1,5 @@
 diff --git a/mobile/shared/components/geckoview/GeckoViewPermission.sys.mjs b/mobile/shared/components/geckoview/GeckoViewPermission.sys.mjs
-index 316bafd2b24b..fe6f1e806a53 100644
+index 316bafd2b2..fe6f1e806a 100644
 --- a/mobile/shared/components/geckoview/GeckoViewPermission.sys.mjs
 +++ b/mobile/shared/components/geckoview/GeckoViewPermission.sys.mjs
 @@ -179,7 +179,7 @@ export class GeckoViewPermission {

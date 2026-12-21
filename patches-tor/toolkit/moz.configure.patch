@@ -1,8 +1,8 @@
 diff --git a/toolkit/moz.configure b/toolkit/moz.configure
-index b3ceb315706f..e717ad3d27c4 100644
+index 8d22b335cd..86516a1101 100644
 --- a/toolkit/moz.configure
 +++ b/toolkit/moz.configure
-@@ -366,7 +366,7 @@ def midir_linux_support(target):
+@@ -369,7 +369,7 @@ def midir_linux_support(target):
  
  @depends(target, midir_linux_support)
  def midir_support(target, midir_linux_support):
@@ -11,7 +11,7 @@ index b3ceb315706f..e717ad3d27c4 100644
          return True
  
  
-@@ -2839,7 +2839,7 @@ def wasm_sandboxing_libraries():
+@@ -2874,7 +2874,7 @@ def wasm_sandboxing_libraries():
  @depends(dependable(wasm_sandboxing_libraries), build_project, target)
  def default_wasm_sandboxing_libraries(libraries, build_project, target):
      if build_project != "tools/rusttests" and target.endianness == "little":

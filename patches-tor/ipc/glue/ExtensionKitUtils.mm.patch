@@ -1,5 +1,5 @@
 diff --git a/ipc/glue/ExtensionKitUtils.mm b/ipc/glue/ExtensionKitUtils.mm
-index 31058126f6fc..83c3220edd2c 100644
+index 31058126f6..83c3220edd 100644
 --- a/ipc/glue/ExtensionKitUtils.mm
 +++ b/ipc/glue/ExtensionKitUtils.mm
 @@ -2,6 +2,8 @@

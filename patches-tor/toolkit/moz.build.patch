@@ -1,8 +1,8 @@
 diff --git a/toolkit/moz.build b/toolkit/moz.build
-index a3bab6b7df94..da036d11b557 100644
+index a7f99f1613..6871d5174d 100644
 --- a/toolkit/moz.build
 +++ b/toolkit/moz.build
-@@ -82,6 +82,8 @@ elif CONFIG["MOZ_WIDGET_TOOLKIT"] == "android":
+@@ -83,6 +83,8 @@ elif CONFIG["MOZ_WIDGET_TOOLKIT"] == "android":
          "system/androidproxy",
          "system/commonproxy",
      ]

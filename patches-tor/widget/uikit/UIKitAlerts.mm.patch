@@ -1,9 +1,9 @@
 diff --git a/widget/uikit/UIKitAlerts.mm b/widget/uikit/UIKitAlerts.mm
 new file mode 100644
-index 000000000000..6c69f91bf227
+index 0000000000..25999b6828
 --- /dev/null
 +++ b/widget/uikit/UIKitAlerts.mm
-@@ -0,0 +1,145 @@
+@@ -0,0 +1,144 @@
 +/* This Source Code Form is subject to the terms of the Mozilla Public
 + * License, v. 2.0. If a copy of the MPL was not distributed with this
 + * file, You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -141,8 +141,7 @@ index 000000000000..6c69f91bf227
 +      callbacks->OnAlertShow();
 +      break;
 +    case GeckoAlertEventClick:
-+      callbacks->OnAlertClick(nullptr,
-+                              nsIAlertCallbacks::ApplicationState::UNKNOWN);
++      callbacks->OnAlertClick(nullptr);
 +      break;
 +    case GeckoAlertEventFinished:
 +      callbacks->OnAlertFinished();

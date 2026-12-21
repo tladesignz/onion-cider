@@ -1,6 +1,6 @@
 diff --git a/gfx/thebes/PrintTargetUIKit.mm b/gfx/thebes/PrintTargetUIKit.mm
 new file mode 100644
-index 000000000000..b632f74ac460
+index 0000000000..905d86b635
 --- /dev/null
 +++ b/gfx/thebes/PrintTargetUIKit.mm
 @@ -0,0 +1,155 @@
@@ -48,7 +48,7 @@ index 000000000000..b632f74ac460
 +}
 +
 +PrintTargetUIKit::PrintTargetUIKit(CGContextRef aPDFContext)
-+    : mPDFContext(aPDFContext) {}
++    : PrintTarget(nullptr, IntSize()), mPDFContext(aPDFContext) {}
 +
 +PrintTargetUIKit::~PrintTargetUIKit() {
 +  if (mCairoSurface) {

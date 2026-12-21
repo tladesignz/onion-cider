@@ -1,5 +1,5 @@
 diff --git a/mobile/shared/actors/SelectionActionDelegateChild.sys.mjs b/mobile/shared/actors/SelectionActionDelegateChild.sys.mjs
-index 6d21d73630db..95d4f534aae7 100644
+index 6d21d73630..95d4f534aa 100644
 --- a/mobile/shared/actors/SelectionActionDelegateChild.sys.mjs
 +++ b/mobile/shared/actors/SelectionActionDelegateChild.sys.mjs
 @@ -2,6 +2,7 @@

@@ -1,5 +1,5 @@
 diff --git a/ipc/glue/ExtensionKitUtils.h b/ipc/glue/ExtensionKitUtils.h
-index fbc21a6bbb25..dbc134397f84 100644
+index fbc21a6bbb..dbc134397f 100644
 --- a/ipc/glue/ExtensionKitUtils.h
 +++ b/ipc/glue/ExtensionKitUtils.h
 @@ -2,6 +2,8 @@

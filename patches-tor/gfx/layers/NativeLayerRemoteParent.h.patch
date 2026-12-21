@@ -1,5 +1,5 @@
 diff --git a/gfx/layers/NativeLayerRemoteParent.h b/gfx/layers/NativeLayerRemoteParent.h
-index a6e5d67864e7..541525075cc5 100644
+index a6e5d67864..541525075c 100644
 --- a/gfx/layers/NativeLayerRemoteParent.h
 +++ b/gfx/layers/NativeLayerRemoteParent.h
 @@ -12,6 +12,8 @@ namespace layers {

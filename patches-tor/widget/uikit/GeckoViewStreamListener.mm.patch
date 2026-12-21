@@ -1,6 +1,6 @@
 diff --git a/widget/uikit/GeckoViewStreamListener.mm b/widget/uikit/GeckoViewStreamListener.mm
 new file mode 100644
-index 000000000000..2b6122601d9b
+index 0000000000..2b6122601d
 --- /dev/null
 +++ b/widget/uikit/GeckoViewStreamListener.mm
 @@ -0,0 +1,476 @@

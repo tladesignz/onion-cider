@@ -1,5 +1,5 @@
 diff --git a/widget/VsyncDispatcher.cpp b/widget/VsyncDispatcher.cpp
-index 1b765196166f..5b417ff42451 100644
+index 1b76519616..5b417ff424 100644
 --- a/widget/VsyncDispatcher.cpp
 +++ b/widget/VsyncDispatcher.cpp
 @@ -139,25 +139,100 @@ static int32_t ComputeFrameRateDivisor(gfx::VsyncSource* aCurrentVsyncSource) {

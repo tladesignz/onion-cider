@@ -1,5 +1,5 @@
 diff --git a/widget/uikit/ScreenHelperUIKit.mm b/widget/uikit/ScreenHelperUIKit.mm
-index b800da5aaa15..4e865962257d 100644
+index b800da5aaa..4e86596225 100644
 --- a/widget/uikit/ScreenHelperUIKit.mm
 +++ b/widget/uikit/ScreenHelperUIKit.mm
 @@ -4,8 +4,9 @@

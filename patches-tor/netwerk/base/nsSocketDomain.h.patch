@@ -1,6 +1,6 @@
 diff --git a/netwerk/base/nsSocketDomain.h b/netwerk/base/nsSocketDomain.h
 new file mode 100644
-index 000000000000..f487bc205149
+index 0000000000..f487bc2051
 --- /dev/null
 +++ b/netwerk/base/nsSocketDomain.h
 @@ -0,0 +1,37 @@

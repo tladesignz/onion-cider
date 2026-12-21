@@ -1,5 +1,5 @@
 diff --git a/toolkit/mozapps/extensions/internal/XPIProvider.sys.mjs b/toolkit/mozapps/extensions/internal/XPIProvider.sys.mjs
-index f448b259154d..c850964f93a5 100644
+index f448b25915..c850964f93 100644
 --- a/toolkit/mozapps/extensions/internal/XPIProvider.sys.mjs
 +++ b/toolkit/mozapps/extensions/internal/XPIProvider.sys.mjs
 @@ -1627,6 +1627,19 @@ var XPIStates = {

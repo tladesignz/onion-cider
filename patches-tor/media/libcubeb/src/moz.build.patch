@@ -1,5 +1,5 @@
 diff --git a/media/libcubeb/src/moz.build b/media/libcubeb/src/moz.build
-index 124908573c67..27ef2acc1706 100644
+index 124908573c..27ef2acc17 100644
 --- a/media/libcubeb/src/moz.build
 +++ b/media/libcubeb/src/moz.build
 @@ -73,6 +73,10 @@ if CONFIG['MOZ_AUDIOUNIT_RUST']:

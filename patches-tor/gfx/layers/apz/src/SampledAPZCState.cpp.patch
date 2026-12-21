@@ -1,5 +1,5 @@
 diff --git a/gfx/layers/apz/src/SampledAPZCState.cpp b/gfx/layers/apz/src/SampledAPZCState.cpp
-index 5876a64994ed..2a07ce585900 100644
+index 5876a64994..2a07ce5859 100644
 --- a/gfx/layers/apz/src/SampledAPZCState.cpp
 +++ b/gfx/layers/apz/src/SampledAPZCState.cpp
 @@ -72,7 +72,8 @@ void SampledAPZCState::ClampVisualScrollOffset(const FrameMetrics& aMetrics) {

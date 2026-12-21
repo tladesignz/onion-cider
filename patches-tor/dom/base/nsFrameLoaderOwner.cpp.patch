@@ -1,5 +1,5 @@
 diff --git a/dom/base/nsFrameLoaderOwner.cpp b/dom/base/nsFrameLoaderOwner.cpp
-index a371c346dcf7..20cac647e185 100644
+index b345dbf809..c77b4ce027 100644
 --- a/dom/base/nsFrameLoaderOwner.cpp
 +++ b/dom/base/nsFrameLoaderOwner.cpp
 @@ -437,6 +437,9 @@ bool nsFrameLoaderOwner::RestoreFrameLoaderFromBFCache(

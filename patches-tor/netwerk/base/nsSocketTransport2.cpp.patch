@@ -1,5 +1,5 @@
 diff --git a/netwerk/base/nsSocketTransport2.cpp b/netwerk/base/nsSocketTransport2.cpp
-index 57cb1a6a1b47..78d270bd165e 100644
+index a06114afd2..310f32df42 100644
 --- a/netwerk/base/nsSocketTransport2.cpp
 +++ b/netwerk/base/nsSocketTransport2.cpp
 @@ -59,6 +59,10 @@
@@ -13,7 +13,7 @@ index 57cb1a6a1b47..78d270bd165e 100644
  /* Following inclusions required for keepalive config not supported by NSPR. */
  #include "private/pprio.h"
  #if defined(XP_WIN)
-@@ -1618,6 +1622,18 @@ nsresult nsSocketTransport::InitiateSocket() {
+@@ -1624,6 +1628,18 @@ nsresult nsSocketTransport::InitiateSocket() {
  
    NetAddrToPRNetAddr(&mNetAddr, &prAddr);
  

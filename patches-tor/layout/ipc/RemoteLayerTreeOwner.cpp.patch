@@ -1,5 +1,5 @@
 diff --git a/layout/ipc/RemoteLayerTreeOwner.cpp b/layout/ipc/RemoteLayerTreeOwner.cpp
-index 577c9aa49ab6..27c6230bc744 100644
+index 577c9aa49a..27c6230bc7 100644
 --- a/layout/ipc/RemoteLayerTreeOwner.cpp
 +++ b/layout/ipc/RemoteLayerTreeOwner.cpp
 @@ -116,14 +116,34 @@ void RemoteLayerTreeOwner::Destroy() {

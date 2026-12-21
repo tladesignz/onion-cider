@@ -1,9 +1,9 @@
 diff --git a/third_party/angle/libGLESv2_gn/moz.build b/third_party/angle/libGLESv2_gn/moz.build
-index 2a0d65cdd386..9acf17239d18 100644
+index f7fc76233e..1027e2fb5a 100644
 --- a/third_party/angle/libGLESv2_gn/moz.build
 +++ b/third_party/angle/libGLESv2_gn/moz.build
-@@ -112,15 +112,25 @@ if CONFIG["OS_TARGET"] == "Darwin":
-     ]
+@@ -80,15 +80,25 @@ if CONFIG["OS_TARGET"] == "Darwin":
+     DEFINES["__STDC_FORMAT_MACROS"] = True
  
      OS_LIBS += [
 -        "-framework Cocoa",

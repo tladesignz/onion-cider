@@ -1,6 +1,6 @@
 diff --git a/widget/uikit/BackgroundColor.h b/widget/uikit/BackgroundColor.h
 new file mode 100644
-index 000000000000..3d8184c4f00b
+index 0000000000..3d8184c4f0
 --- /dev/null
 +++ b/widget/uikit/BackgroundColor.h
 @@ -0,0 +1,21 @@

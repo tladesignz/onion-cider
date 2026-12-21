@@ -1,5 +1,5 @@
 diff --git a/dom/events/EventStateManager.h b/dom/events/EventStateManager.h
-index fbebbb0eb663..92cdfdc49cbe 100644
+index 24bd0f5c5a..c72fd066b5 100644
 --- a/dom/events/EventStateManager.h
 +++ b/dom/events/EventStateManager.h
 @@ -543,6 +543,11 @@ class EventStateManager : public nsSupportsWeakReference, public nsIObserver {

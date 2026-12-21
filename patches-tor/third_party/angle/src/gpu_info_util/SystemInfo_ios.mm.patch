@@ -1,6 +1,6 @@
 diff --git a/third_party/angle/src/gpu_info_util/SystemInfo_ios.mm b/third_party/angle/src/gpu_info_util/SystemInfo_ios.mm
 new file mode 100644
-index 000000000000..60a0feeeb463
+index 0000000000..60a0feeeb4
 --- /dev/null
 +++ b/third_party/angle/src/gpu_info_util/SystemInfo_ios.mm
 @@ -0,0 +1,35 @@

@@ -1,5 +1,5 @@
 diff --git a/layout/style/res/accessiblecaret.css b/layout/style/res/accessiblecaret.css
-index 5ffab8c4e9e1..f56958afdee0 100644
+index 5ffab8c4e9..f56958afde 100644
 --- a/layout/style/res/accessiblecaret.css
 +++ b/layout/style/res/accessiblecaret.css
 @@ -5,9 +5,13 @@

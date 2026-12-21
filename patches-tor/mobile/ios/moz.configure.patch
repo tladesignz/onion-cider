@@ -1,5 +1,5 @@
 diff --git a/mobile/ios/moz.configure b/mobile/ios/moz.configure
-index 3919d4b3a4f7..01cec191bda5 100644
+index 3919d4b3a4..01cec191bd 100644
 --- a/mobile/ios/moz.configure
 +++ b/mobile/ios/moz.configure
 @@ -3,6 +3,7 @@

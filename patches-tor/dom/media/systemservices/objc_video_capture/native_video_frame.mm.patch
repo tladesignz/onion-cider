@@ -1,6 +1,6 @@
 diff --git a/dom/media/systemservices/objc_video_capture/native_video_frame.mm b/dom/media/systemservices/objc_video_capture/native_video_frame.mm
 new file mode 100644
-index 000000000000..2e7a1e74f4e2
+index 0000000000..2e7a1e74f4
 --- /dev/null
 +++ b/dom/media/systemservices/objc_video_capture/native_video_frame.mm
 @@ -0,0 +1,183 @@

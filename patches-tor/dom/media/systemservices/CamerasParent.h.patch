@@ -1,5 +1,5 @@
 diff --git a/dom/media/systemservices/CamerasParent.h b/dom/media/systemservices/CamerasParent.h
-index 18fe4aba162e..2514101db58f 100644
+index 18fe4aba16..2514101db5 100644
 --- a/dom/media/systemservices/CamerasParent.h
 +++ b/dom/media/systemservices/CamerasParent.h
 @@ -5,6 +5,8 @@

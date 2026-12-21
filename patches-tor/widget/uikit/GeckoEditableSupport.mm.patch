@@ -1,6 +1,6 @@
 diff --git a/widget/uikit/GeckoEditableSupport.mm b/widget/uikit/GeckoEditableSupport.mm
 new file mode 100644
-index 000000000000..ddbbc816898f
+index 0000000000..ddbbc81689
 --- /dev/null
 +++ b/widget/uikit/GeckoEditableSupport.mm
 @@ -0,0 +1,4362 @@

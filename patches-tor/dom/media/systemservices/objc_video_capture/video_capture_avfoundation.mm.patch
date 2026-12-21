@@ -1,5 +1,5 @@
 diff --git a/dom/media/systemservices/objc_video_capture/video_capture_avfoundation.mm b/dom/media/systemservices/objc_video_capture/video_capture_avfoundation.mm
-index 46b8395dacc9..152caeb9c3a0 100644
+index 46b8395dac..152caeb9c3 100644
 --- a/dom/media/systemservices/objc_video_capture/video_capture_avfoundation.mm
 +++ b/dom/media/systemservices/objc_video_capture/video_capture_avfoundation.mm
 @@ -4,12 +4,14 @@

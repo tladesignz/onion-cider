@@ -1,6 +1,6 @@
 diff --git a/widget/uikit/nsDragService.mm b/widget/uikit/nsDragService.mm
 new file mode 100644
-index 000000000000..fcee712ca7be
+index 0000000000..fcee712ca7
 --- /dev/null
 +++ b/widget/uikit/nsDragService.mm
 @@ -0,0 +1,149 @@

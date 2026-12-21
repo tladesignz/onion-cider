@@ -1,8 +1,8 @@
 diff --git a/docshell/base/CanonicalBrowsingContext.cpp b/docshell/base/CanonicalBrowsingContext.cpp
-index 6f66e6563810..298c4ee8b7ff 100644
+index 2add04cde3..2623ff1803 100644
 --- a/docshell/base/CanonicalBrowsingContext.cpp
 +++ b/docshell/base/CanonicalBrowsingContext.cpp
-@@ -61,6 +61,7 @@
+@@ -62,6 +62,7 @@
  #include "nsIXULRuntime.h"
  #include "nsNetUtil.h"
  #include "nsSHistory.h"
@@ -10,7 +10,7 @@ index 6f66e6563810..298c4ee8b7ff 100644
  #include "nsSecureBrowserUI.h"
  #include "nsQueryObject.h"
  #include "nsBrowserStatusFilter.h"
-@@ -332,6 +333,10 @@ void CanonicalBrowsingContext::ReplacedBy(
+@@ -333,6 +334,10 @@ void CanonicalBrowsingContext::ReplacedBy(
    txn.SetAllowJavascript(GetAllowJavascript());
    txn.SetForceEnableTrackingProtection(GetForceEnableTrackingProtection());
    txn.SetUserAgentOverride(GetUserAgentOverride());
@@ -21,7 +21,7 @@ index 6f66e6563810..298c4ee8b7ff 100644
    txn.SetSuspendMediaWhenInactive(GetSuspendMediaWhenInactive());
    txn.SetDisplayMode(GetDisplayMode());
    txn.SetForceDesktopViewport(GetForceDesktopViewport());
-@@ -2144,6 +2149,65 @@ void CanonicalBrowsingContext::Stop(uint32_t aStopFlags) {
+@@ -2145,6 +2150,65 @@ void CanonicalBrowsingContext::Stop(uint32_t aStopFlags) {
    }
  }
  

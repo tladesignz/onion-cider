@@ -1,5 +1,5 @@
 diff --git a/uriloader/exthandler/uikit/nsOSHelperAppService.mm b/uriloader/exthandler/uikit/nsOSHelperAppService.mm
-index 552dd81e8461..1a86a18a8339 100644
+index 552dd81e84..1a86a18a83 100644
 --- a/uriloader/exthandler/uikit/nsOSHelperAppService.mm
 +++ b/uriloader/exthandler/uikit/nsOSHelperAppService.mm
 @@ -2,7 +2,59 @@

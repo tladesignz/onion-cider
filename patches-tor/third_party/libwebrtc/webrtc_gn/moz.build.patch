@@ -1,5 +1,5 @@
 diff --git a/third_party/libwebrtc/webrtc_gn/moz.build b/third_party/libwebrtc/webrtc_gn/moz.build
-index 8f65ea1e5422..faec3aca0d2a 100644
+index 8f65ea1e54..faec3aca0d 100644
 --- a/third_party/libwebrtc/webrtc_gn/moz.build
 +++ b/third_party/libwebrtc/webrtc_gn/moz.build
 @@ -76,8 +76,10 @@ if CONFIG["OS_TARGET"] == "Darwin":

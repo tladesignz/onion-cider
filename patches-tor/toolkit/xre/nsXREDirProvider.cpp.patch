@@ -1,0 +1,15 @@
+diff --git a/toolkit/xre/nsXREDirProvider.cpp b/toolkit/xre/nsXREDirProvider.cpp
+index 6ff843ee82..c1522dd3ed 100644
+--- a/toolkit/xre/nsXREDirProvider.cpp
++++ b/toolkit/xre/nsXREDirProvider.cpp
+@@ -1328,7 +1328,9 @@ nsresult nsXREDirProvider::GetUserDataDirectoryHome(nsIFile** aFile,
+     return gDataDirHome->Clone(aFile);
+   }
+ 
+-#if defined(RELATIVE_DATA_DIR)
++  // Portable mode resolves the data dir inside the app bundle, which is
++  // read-only on iOS; let iOS fall through to the UIKit container path.
++#if defined(RELATIVE_DATA_DIR) && !defined(XP_IOS)
+   {
+     RefPtr<nsXREDirProvider> singleton = GetSingleton();
+     if (!singleton) {

@@ -1,5 +1,5 @@
 diff --git a/dom/gamepad/ipc/GamepadEventTypes.ipdlh b/dom/gamepad/ipc/GamepadEventTypes.ipdlh
-index 6cf2d6219c49..c860471b60f8 100644
+index 6cf2d6219c..c860471b60 100644
 --- a/dom/gamepad/ipc/GamepadEventTypes.ipdlh
 +++ b/dom/gamepad/ipc/GamepadEventTypes.ipdlh
 @@ -39,6 +39,14 @@ struct GamepadButtonInformation {

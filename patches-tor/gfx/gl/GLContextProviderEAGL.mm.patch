@@ -1,5 +1,5 @@
 diff --git a/gfx/gl/GLContextProviderEAGL.mm b/gfx/gl/GLContextProviderEAGL.mm
-index 8a6f148dba39..848cca7cfa13 100644
+index 8a6f148dba..848cca7cfa 100644
 --- a/gfx/gl/GLContextProviderEAGL.mm
 +++ b/gfx/gl/GLContextProviderEAGL.mm
 @@ -59,17 +59,18 @@

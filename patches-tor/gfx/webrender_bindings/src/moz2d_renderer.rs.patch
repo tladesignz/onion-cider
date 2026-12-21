@@ -1,5 +1,5 @@
 diff --git a/gfx/webrender_bindings/src/moz2d_renderer.rs b/gfx/webrender_bindings/src/moz2d_renderer.rs
-index 463c61318693..f07e1c5bae89 100644
+index 463c613186..f07e1c5bae 100644
 --- a/gfx/webrender_bindings/src/moz2d_renderer.rs
 +++ b/gfx/webrender_bindings/src/moz2d_renderer.rs
 @@ -22,6 +22,8 @@ use std::collections::btree_map::BTreeMap;

@@ -1,5 +1,5 @@
 diff --git a/toolkit/xre/IOSBootstrap.mm b/toolkit/xre/IOSBootstrap.mm
-index 264320aed775..9459dee3e43c 100644
+index 264320aed7..9459dee3e4 100644
 --- a/toolkit/xre/IOSBootstrap.mm
 +++ b/toolkit/xre/IOSBootstrap.mm
 @@ -8,13 +8,28 @@

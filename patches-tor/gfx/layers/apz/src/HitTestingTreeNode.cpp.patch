@@ -1,5 +1,5 @@
 diff --git a/gfx/layers/apz/src/HitTestingTreeNode.cpp b/gfx/layers/apz/src/HitTestingTreeNode.cpp
-index 4ac96ab73838..f2ae5a842843 100644
+index 4ac96ab738..f2ae5a8428 100644
 --- a/gfx/layers/apz/src/HitTestingTreeNode.cpp
 +++ b/gfx/layers/apz/src/HitTestingTreeNode.cpp
 @@ -269,7 +269,8 @@ const CSSTransformMatrix& HitTestingTreeNode::GetTransform() const {

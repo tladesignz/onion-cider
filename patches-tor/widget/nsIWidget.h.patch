@@ -1,8 +1,30 @@
 diff --git a/widget/nsIWidget.h b/widget/nsIWidget.h
-index b515729bd3ff..5aad4bf8fd9e 100644
+index 2d06d7b7dd..2196a043a6 100644
 --- a/widget/nsIWidget.h
 +++ b/widget/nsIWidget.h
-@@ -1634,8 +1634,8 @@ class nsIWidget : public nsSupportsWeakReference {
+@@ -72,6 +72,7 @@ class WidgetGUIEvent;
+ class WidgetInputEvent;
+ class WidgetKeyboardEvent;
+ enum ScreenRotation : uint8_t;
++enum class SwipeInputSource : uint8_t;
+ enum class ColorScheme : uint8_t;
+ enum class NativeKeyBindingsType : uint8_t;
+ enum class WindowButtonType : uint8_t;
+@@ -1254,9 +1255,10 @@ class nsIWidget : public nsSupportsWeakReference {
+    */
+   virtual void ReportSwipeStarted(uint64_t aInputBlockId, bool aStartSwipe);
+ 
+-  void TrackScrollEventAsSwipe(const mozilla::PanGestureInput& aSwipeStartEvent,
+-                               uint32_t aAllowedDirections,
+-                               uint64_t aInputBlockId);
++  virtual void TrackScrollEventAsSwipe(
++      const mozilla::PanGestureInput& aSwipeStartEvent,
++      uint32_t aAllowedDirections, uint64_t aInputBlockId,
++      mozilla::SwipeInputSource aInputSource);
+   struct SwipeInfo {
+     bool wantsSwipe;
+     uint32_t allowedDirections;
+@@ -1604,8 +1606,8 @@ class nsIWidget : public nsSupportsWeakReference {
      NUMERIC_KEY_PAD = 0x01000000,  // when the key is coming from the keypad
  
      ALL_BITS = CAPS_LOCK | NUM_LOCK | SHIFT_L | SHIFT_R | CTRL_L | CTRL_R |
@@ -13,17 +35,32 @@ index b515729bd3ff..5aad4bf8fd9e 100644
    };
  
    /**
-@@ -2354,6 +2354,8 @@ class nsIWidget : public nsSupportsWeakReference {
+@@ -2315,20 +2317,39 @@ class nsIWidget : public nsSupportsWeakReference {
    virtual void NotifyCompositorScrollUpdates(
        const nsTArray<mozilla::layers::CompositorScrollUpdate>& aUpdates) {}
  
 +  virtual void OnUiCompositorControllerOpen() {}
 +
++  /**
++   * DidComposite is called when the compositor has rendered a transaction sent
++   * by this widget's window renderer.
++   */
++  virtual void DidComposite(mozilla::layers::TransactionId aTransactionId) {}
++
++  /**
++   * RemoteFramePaintRetainedChanged is called when a remote frame in this
++   * widget starts or stops painting a previous page while waiting for the
++   * page it switched to.
++   */
++  virtual void RemoteFramePaintRetainedChanged(bool aRetained) {}
++
  #if defined(MOZ_WIDGET_ANDROID)
    /**
     * RecvToolbarAnimatorMessageFromCompositor receive message from compositor
-@@ -2362,12 +2364,16 @@ class nsIWidget : public nsSupportsWeakReference {
-    * @param aMessage message being sent to Android UI thread.
+    * thread.
+    *
+-   * @param aMessage message being sent to Android UI thread.
++   * @param aMessage message being sent to the UI thread.
     */
    virtual void RecvToolbarAnimatorMessageFromCompositor(int32_t aMessage) {}
 +#endif

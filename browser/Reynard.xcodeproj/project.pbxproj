@@ -179,6 +179,11 @@
 		};
 		A0AF984A30D585DA0007E11C /* patches-tor */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			explicitFolders = (
+				dom,
+				editor,
+				ipc,
+			);
 			name = "patches-tor";
 			path = "../patches-tor";
 			sourceTree = SOURCE_ROOT;
@@ -612,7 +617,6 @@
 					"-lmozavcodec",
 					"-lmozavutil",
 					"-lgkcodecs",
-					"-lmozinference",
 					"-Wl,-hidden-lidevice_ffi",
 					"-lZIPFoundation",
 				);
@@ -684,7 +688,6 @@
 					"-lmozavcodec",
 					"-lmozavutil",
 					"-lgkcodecs",
-					"-lmozinference",
 					"-Wl,-hidden-lidevice_ffi",
 					"-lZIPFoundation",
 				);
@@ -869,7 +872,6 @@
 					"-lmozavcodec",
 					"-lmozavutil",
 					"-lgkcodecs",
-					"-lmozinference",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "$(PRODUCT_BUNDLE_IDENTIFIER_GECKO)";
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
@@ -925,7 +927,6 @@
 					"-lmozavcodec",
 					"-lmozavutil",
 					"-lgkcodecs",
-					"-lmozinference",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "$(PRODUCT_BUNDLE_IDENTIFIER_GECKO)";
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
@@ -977,7 +978,6 @@
 					"-lmozavcodec",
 					"-lmozavutil",
 					"-lgkcodecs",
-					"-lmozinference",
 					"-Wl,-u,_NSExtensionMain",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "$(PRODUCT_BUNDLE_IDENTIFIER_HELPER)";
@@ -1024,7 +1024,6 @@
 					"-lmozavcodec",
 					"-lmozavutil",
 					"-lgkcodecs",
-					"-lmozinference",
 					"-Wl,-u,_NSExtensionMain",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "$(PRODUCT_BUNDLE_IDENTIFIER_HELPER)";

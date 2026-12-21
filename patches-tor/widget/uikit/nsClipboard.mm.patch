@@ -1,6 +1,6 @@
 diff --git a/widget/uikit/nsClipboard.mm b/widget/uikit/nsClipboard.mm
 new file mode 100644
-index 000000000000..db35e4638780
+index 0000000000..db35e46387
 --- /dev/null
 +++ b/widget/uikit/nsClipboard.mm
 @@ -0,0 +1,433 @@

@@ -1,5 +1,5 @@
 diff --git a/dom/media/systemservices/CamerasParent.cpp b/dom/media/systemservices/CamerasParent.cpp
-index a107bc4f0eb3..aa44e5180c5e 100644
+index a107bc4f0e..aa44e5180c 100644
 --- a/dom/media/systemservices/CamerasParent.cpp
 +++ b/dom/media/systemservices/CamerasParent.cpp
 @@ -35,6 +35,11 @@

@@ -1,5 +1,5 @@
 diff --git a/gfx/ipc/InProcessCompositorSession.cpp b/gfx/ipc/InProcessCompositorSession.cpp
-index 15a81dd75aff..cb51f0a614be 100644
+index 15a81dd75a..cb51f0a614 100644
 --- a/gfx/ipc/InProcessCompositorSession.cpp
 +++ b/gfx/ipc/InProcessCompositorSession.cpp
 @@ -86,12 +86,12 @@ void InProcessCompositorSession::Shutdown() {

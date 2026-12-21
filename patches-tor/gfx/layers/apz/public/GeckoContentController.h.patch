@@ -1,0 +1,18 @@
+diff --git a/gfx/layers/apz/public/GeckoContentController.h b/gfx/layers/apz/public/GeckoContentController.h
+index 86cff3f631..f093004a72 100644
+--- a/gfx/layers/apz/public/GeckoContentController.h
++++ b/gfx/layers/apz/public/GeckoContentController.h
+@@ -171,6 +171,13 @@ class GeckoContentController {
+ 
+   GeckoContentController() = default;
+ 
++  /**
++   * Notify the parent process that the root content stopped panning,
++   * zooming or flinging.
++   */
++  virtual void NotifyRootContentTransformEnd(const ScrollableLayerGuid& aGuid) {
++  }
++
+   /**
+    * Needs to be called on the main thread.
+    */

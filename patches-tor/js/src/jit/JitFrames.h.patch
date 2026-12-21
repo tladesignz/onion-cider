@@ -1,5 +1,5 @@
 diff --git a/js/src/jit/JitFrames.h b/js/src/jit/JitFrames.h
-index 1373380d563f..b753415b2daf 100644
+index 1373380d56..b753415b2d 100644
 --- a/js/src/jit/JitFrames.h
 +++ b/js/src/jit/JitFrames.h
 @@ -29,6 +29,7 @@ namespace jit {

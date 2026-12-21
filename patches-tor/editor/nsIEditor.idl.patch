@@ -1,5 +1,5 @@
 diff --git a/editor/nsIEditor.idl b/editor/nsIEditor.idl
-index 2344d03b9ce5..106315e743ef 100644
+index 2344d03b9c..106315e743 100644
 --- a/editor/nsIEditor.idl
 +++ b/editor/nsIEditor.idl
 @@ -40,6 +40,7 @@ interface nsIEditor  : nsISupports

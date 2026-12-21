@@ -1,5 +1,5 @@
 diff --git a/mobile/shared/modules/geckoview/GeckoViewContent.sys.mjs b/mobile/shared/modules/geckoview/GeckoViewContent.sys.mjs
-index 588071279542..c51949ce496c 100644
+index 1cabc7b3b8..f23b075550 100644
 --- a/mobile/shared/modules/geckoview/GeckoViewContent.sys.mjs
 +++ b/mobile/shared/modules/geckoview/GeckoViewContent.sys.mjs
 @@ -3,6 +3,7 @@
@@ -8,12 +8,12 @@ index 588071279542..c51949ce496c 100644
  import { GeckoViewModule } from "resource://gre/modules/GeckoViewModule.sys.mjs";
 +import { gAutofillManager } from "resource://gre/modules/GeckoViewAutofill.sys.mjs";
  
- export class GeckoViewContent extends GeckoViewModule {
-   onInit() {
-@@ -29,6 +30,11 @@ export class GeckoViewContent extends GeckoViewModule {
-       "GeckoView:GetWebCompatInfo",
-       "GeckoView:SendGleanBrokenSiteReport",
+ const lazy = {};
+ ChromeUtils.defineESModuleGetters(lazy, {
+@@ -34,6 +35,11 @@ export class GeckoViewContent extends GeckoViewModule {
        "GeckoView:SendMoreWebCompatInfo",
+       "GeckoView:GetTorCircuits",
+       "GeckoView:NewTorCircuit",
 +
 +      // New events
 +      "GeckoView:Autofill:FillOneTimeCode",
@@ -22,7 +22,7 @@ index 588071279542..c51949ce496c 100644
      ]);
    }
  
-@@ -176,6 +182,19 @@ export class GeckoViewContent extends GeckoViewModule {
+@@ -181,6 +187,19 @@ export class GeckoViewContent extends GeckoViewModule {
    onEvent(aEvent, aData, aCallback) {
      debug`onEvent: event=${aEvent}, data=${aData}`;
  
@@ -42,7 +42,7 @@ index 588071279542..c51949ce496c 100644
      switch (aEvent) {
        case "GeckoViewContent:ExitFullScreen":
          this.browser.ownerDocument.exitFullscreen();
-@@ -507,6 +526,54 @@ export class GeckoViewContent extends GeckoViewModule {
+@@ -524,6 +543,54 @@ export class GeckoViewContent extends GeckoViewModule {
      aCallback.onSuccess(await this.actor.containsFormData());
    }
  

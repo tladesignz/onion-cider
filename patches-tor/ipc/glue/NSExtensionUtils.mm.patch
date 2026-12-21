@@ -1,6 +1,6 @@
 diff --git a/ipc/glue/NSExtensionUtils.mm b/ipc/glue/NSExtensionUtils.mm
 new file mode 100644
-index 000000000000..5e5f93bf9aa8
+index 0000000000..5e5f93bf9a
 --- /dev/null
 +++ b/ipc/glue/NSExtensionUtils.mm
 @@ -0,0 +1,380 @@

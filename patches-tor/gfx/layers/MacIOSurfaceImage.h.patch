@@ -1,5 +1,5 @@
 diff --git a/gfx/layers/MacIOSurfaceImage.h b/gfx/layers/MacIOSurfaceImage.h
-index 55fa3b31edf7..547340c44df2 100644
+index 55fa3b31ed..547340c44d 100644
 --- a/gfx/layers/MacIOSurfaceImage.h
 +++ b/gfx/layers/MacIOSurfaceImage.h
 @@ -26,6 +26,7 @@ class MacIOSurfaceImage : public Image {

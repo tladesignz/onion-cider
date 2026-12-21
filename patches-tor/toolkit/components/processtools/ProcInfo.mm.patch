@@ -1,5 +1,5 @@
 diff --git a/toolkit/components/processtools/ProcInfo.mm b/toolkit/components/processtools/ProcInfo.mm
-index 8e5b6a4aa346..18072b450bf1 100644
+index 8e5b6a4aa3..18072b450b 100644
 --- a/toolkit/components/processtools/ProcInfo.mm
 +++ b/toolkit/components/processtools/ProcInfo.mm
 @@ -84,8 +84,10 @@ nsresult GetGpuTimeSinceProcessStartInMs(uint64_t* aResult) {

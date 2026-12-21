@@ -1,5 +1,5 @@
 diff --git a/editor/libeditor/EditorController.cpp b/editor/libeditor/EditorController.cpp
-index e5f7a80528b3..332a7abb08a0 100644
+index e5f7a80528..332a7abb08 100644
 --- a/editor/libeditor/EditorController.cpp
 +++ b/editor/libeditor/EditorController.cpp
 @@ -43,6 +43,7 @@ void EditorController::RegisterEditingCommands(

@@ -1,6 +1,6 @@
 diff --git a/widget/uikit/ExternalResponseService.h b/widget/uikit/ExternalResponseService.h
 new file mode 100644
-index 000000000000..2285d43d504d
+index 0000000000..2285d43d50
 --- /dev/null
 +++ b/widget/uikit/ExternalResponseService.h
 @@ -0,0 +1,29 @@

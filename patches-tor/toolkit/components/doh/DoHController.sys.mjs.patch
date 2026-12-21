@@ -1,5 +1,5 @@
 diff --git a/toolkit/components/doh/DoHController.sys.mjs b/toolkit/components/doh/DoHController.sys.mjs
-index dd4441d3d0c6..90770a7ca08c 100644
+index dd4441d3d0..90770a7ca0 100644
 --- a/toolkit/components/doh/DoHController.sys.mjs
 +++ b/toolkit/components/doh/DoHController.sys.mjs
 @@ -12,6 +12,7 @@ import { XPCOMUtils } from "resource://gre/modules/XPCOMUtils.sys.mjs";

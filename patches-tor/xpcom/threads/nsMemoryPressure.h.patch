@@ -1,5 +1,5 @@
 diff --git a/xpcom/threads/nsMemoryPressure.h b/xpcom/threads/nsMemoryPressure.h
-index c9d18400b3a2..d5f415121fa2 100644
+index c9d18400b3..d5f415121f 100644
 --- a/xpcom/threads/nsMemoryPressure.h
 +++ b/xpcom/threads/nsMemoryPressure.h
 @@ -47,6 +47,8 @@ extern const char16_t* const kSubTopicLowMemoryOngoing;

@@ -1,5 +1,5 @@
 diff --git a/mobile/shared/actors/GeckoViewAutoFillChild.sys.mjs b/mobile/shared/actors/GeckoViewAutoFillChild.sys.mjs
-index 5c273d0eaee3..fb1551c7d1a2 100644
+index 5c273d0eae..fb1551c7d1 100644
 --- a/mobile/shared/actors/GeckoViewAutoFillChild.sys.mjs
 +++ b/mobile/shared/actors/GeckoViewAutoFillChild.sys.mjs
 @@ -3,7 +3,11 @@

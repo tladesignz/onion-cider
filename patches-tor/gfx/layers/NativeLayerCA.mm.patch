@@ -1,5 +1,5 @@
 diff --git a/gfx/layers/NativeLayerCA.mm b/gfx/layers/NativeLayerCA.mm
-index 5833152d1932..4e108d69bd9b 100644
+index cc1bd339e0..521515dc8c 100644
 --- a/gfx/layers/NativeLayerCA.mm
 +++ b/gfx/layers/NativeLayerCA.mm
 @@ -10,6 +10,9 @@
@@ -60,11 +60,11 @@ index 5833152d1932..4e108d69bd9b 100644
 +}
 +
 +CFTypeRefPtr<IOSurfaceRef> NativeLayerRootCA::Snapshot(
-+    const gfx::IntSize& aSize) {
++    const gfx::IntSize& aSize, float aScale) {
 +  float scale;
 +  {
 +    MutexAutoLock lock(mMutex);
-+    scale = mBackingScale;
++    scale = mBackingScale * aScale;
 +  }
 +
 +  RefPtr<MacIOSurface> surface = MacIOSurface::CreateIOSurface(

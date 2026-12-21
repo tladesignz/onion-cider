@@ -1,0 +1,13 @@
+diff --git a/layout/generic/nsSubDocumentFrame.h b/layout/generic/nsSubDocumentFrame.h
+index 01c397ed43..cd71d3ed6a 100644
+--- a/layout/generic/nsSubDocumentFrame.h
++++ b/layout/generic/nsSubDocumentFrame.h
+@@ -171,6 +171,8 @@ class nsSubDocumentFrame final : public nsAtomicContainerFrame,
+   bool FixUpInProcessPresShellsAfterAttach();
+   void PrepareInProcessPresShellsForDetach();
+ 
++  void SetRetainedRemoteFrame(Maybe<RemoteFramePaintData>&& aPaintData);
++
+   bool IsInline() const { return mIsInline; }
+ 
+   // Show our document viewer. The document viewer is hidden via a script

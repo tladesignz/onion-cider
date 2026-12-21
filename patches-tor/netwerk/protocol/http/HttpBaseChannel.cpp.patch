@@ -1,8 +1,8 @@
 diff --git a/netwerk/protocol/http/HttpBaseChannel.cpp b/netwerk/protocol/http/HttpBaseChannel.cpp
-index 8cb9da392c4b..71c0ef8053cf 100644
+index 7b4da68cfd..f489079f55 100644
 --- a/netwerk/protocol/http/HttpBaseChannel.cpp
 +++ b/netwerk/protocol/http/HttpBaseChannel.cpp
-@@ -4549,9 +4549,11 @@ bool HttpBaseChannel::ShouldIntercept(nsIURI* aURI) {
+@@ -4519,9 +4519,11 @@ bool HttpBaseChannel::ShouldIntercept(nsIURI* aURI) {
    GetCallback(controller);
    bool shouldIntercept = false;
  
@@ -14,7 +14,7 @@ index 8cb9da392c4b..71c0ef8053cf 100644
  
    // We should never intercept internal redirects.  The ServiceWorker code
    // can trigger interntal redirects as the result of a FetchEvent.  If
-@@ -4572,7 +4574,11 @@ bool HttpBaseChannel::ShouldIntercept(nsIURI* aURI) {
+@@ -4542,7 +4544,11 @@ bool HttpBaseChannel::ShouldIntercept(nsIURI* aURI) {
    bool internalRedirect =
        mLastRedirectFlags & nsIChannelEventSink::REDIRECT_INTERNAL;
  

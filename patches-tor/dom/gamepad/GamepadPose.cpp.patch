@@ -1,5 +1,5 @@
 diff --git a/dom/gamepad/GamepadPose.cpp b/dom/gamepad/GamepadPose.cpp
-index c962f043445e..16b80e5fbfb9 100644
+index c962f04344..16b80e5fbf 100644
 --- a/dom/gamepad/GamepadPose.cpp
 +++ b/dom/gamepad/GamepadPose.cpp
 @@ -62,9 +62,9 @@ void GamepadPose::GetLinearVelocity(JSContext* aJSContext,

@@ -1,8 +1,8 @@
 diff --git a/dom/base/Document.cpp b/dom/base/Document.cpp
-index 0e2f89ffd00e..6a70910e89e6 100644
+index c4102e34b0..92d545519b 100644
 --- a/dom/base/Document.cpp
 +++ b/dom/base/Document.cpp
-@@ -17566,12 +17566,13 @@ void Document::RequestFullscreenInContentProcess(
+@@ -17497,12 +17497,13 @@ void Document::RequestFullscreenInContentProcess(
    }
  
    auto fullscreenKeyboardLock = aRequest->mFullscreenKeyboardLock;
@@ -17,7 +17,7 @@ index 0e2f89ffd00e..6a70910e89e6 100644
          if (!self->HasPendingFullscreenRequests()) {
            return;
          }
-@@ -17591,7 +17592,14 @@ void Document::RequestFullscreenInContentProcess(
+@@ -17522,7 +17523,14 @@ void Document::RequestFullscreenInContentProcess(
                                 /* aCancelable */ false, detail);
          event->SetTrusted(true);
          event->WidgetEventPtr()->mFlags.mOnlyChromeDispatch = true;
@@ -33,7 +33,7 @@ index 0e2f89ffd00e..6a70910e89e6 100644
        }));
  }
  
-@@ -17681,9 +17689,29 @@ void Document::AddPendingFullscreenEvent(
+@@ -17612,9 +17620,29 @@ void Document::AddPendingFullscreenEvent(
  // https://fullscreen.spec.whatwg.org/#run-the-fullscreen-steps
  void Document::RunFullscreenSteps() {
    auto events = std::move(mPendingFullscreenEvents);

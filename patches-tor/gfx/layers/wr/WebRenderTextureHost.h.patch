@@ -1,5 +1,5 @@
 diff --git a/gfx/layers/wr/WebRenderTextureHost.h b/gfx/layers/wr/WebRenderTextureHost.h
-index baaf5f4a09b0..5fc0d8671a27 100644
+index baaf5f4a09..5fc0d8671a 100644
 --- a/gfx/layers/wr/WebRenderTextureHost.h
 +++ b/gfx/layers/wr/WebRenderTextureHost.h
 @@ -69,6 +69,10 @@ class WebRenderTextureHost final : public TextureHost {

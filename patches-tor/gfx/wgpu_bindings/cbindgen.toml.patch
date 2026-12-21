@@ -1,5 +1,5 @@
 diff --git a/gfx/wgpu_bindings/cbindgen.toml b/gfx/wgpu_bindings/cbindgen.toml
-index 6704c5a5d4ac..2e3d272579c7 100644
+index 6704c5a5d4..2e3d272579 100644
 --- a/gfx/wgpu_bindings/cbindgen.toml
 +++ b/gfx/wgpu_bindings/cbindgen.toml
 @@ -138,4 +138,5 @@ bitflags = true

@@ -1,8 +1,8 @@
 diff --git a/dom/events/EventListenerManager.cpp b/dom/events/EventListenerManager.cpp
-index 30c500372aa5..15810535a6a2 100644
+index 4688618ccc..6eb16555c0 100644
 --- a/dom/events/EventListenerManager.cpp
 +++ b/dom/events/EventListenerManager.cpp
-@@ -711,8 +711,13 @@ void EventListenerManager::EnableDevice(nsAtom* aTypeAtom) {
+@@ -709,8 +709,13 @@ void EventListenerManager::EnableDevice(nsAtom* aTypeAtom) {
    }
  
    if (aTypeAtom == nsGkAtoms::ondeviceorientation) {
@@ -17,7 +17,7 @@ index 30c500372aa5..15810535a6a2 100644
  #else
      window->EnableDeviceSensor(SENSOR_ORIENTATION);
  #endif
-@@ -720,9 +725,11 @@ void EventListenerManager::EnableDevice(nsAtom* aTypeAtom) {
+@@ -718,9 +723,11 @@ void EventListenerManager::EnableDevice(nsAtom* aTypeAtom) {
    }
  
    if (aTypeAtom == nsGkAtoms::ondeviceorientationabsolute) {
@@ -30,7 +30,7 @@ index 30c500372aa5..15810535a6a2 100644
  #else
      window->EnableDeviceSensor(SENSOR_ORIENTATION);
  #endif
-@@ -763,19 +770,25 @@ void EventListenerManager::DisableDevice(nsAtom* aTypeAtom) {
+@@ -761,19 +768,25 @@ void EventListenerManager::DisableDevice(nsAtom* aTypeAtom) {
    }
  
    if (aTypeAtom == nsGkAtoms::ondeviceorientation) {

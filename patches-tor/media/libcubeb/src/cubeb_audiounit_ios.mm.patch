@@ -1,6 +1,6 @@
 diff --git a/media/libcubeb/src/cubeb_audiounit_ios.mm b/media/libcubeb/src/cubeb_audiounit_ios.mm
 new file mode 100644
-index 000000000000..cfd1e4a21dc9
+index 0000000000..cfd1e4a21d
 --- /dev/null
 +++ b/media/libcubeb/src/cubeb_audiounit_ios.mm
 @@ -0,0 +1,585 @@

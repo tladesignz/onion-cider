@@ -1,6 +1,6 @@
 diff --git a/gfx/thebes/PrintTargetUIKit.h b/gfx/thebes/PrintTargetUIKit.h
 new file mode 100644
-index 000000000000..8e46b6325523
+index 0000000000..8e46b63255
 --- /dev/null
 +++ b/gfx/thebes/PrintTargetUIKit.h
 @@ -0,0 +1,49 @@

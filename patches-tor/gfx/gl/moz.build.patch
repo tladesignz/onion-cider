@@ -1,5 +1,5 @@
 diff --git a/gfx/gl/moz.build b/gfx/gl/moz.build
-index d3da2796aaef..debe496e1a42 100644
+index d3da2796aa..debe496e1a 100644
 --- a/gfx/gl/moz.build
 +++ b/gfx/gl/moz.build
 @@ -99,6 +99,13 @@ elif gl_provider == "EAGL":

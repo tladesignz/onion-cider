@@ -1,5 +1,5 @@
 diff --git a/gfx/layers/apz/src/GestureEventListener.cpp b/gfx/layers/apz/src/GestureEventListener.cpp
-index 9c4f4b9e3ba5..6b1d8ab0d2ec 100644
+index 9c4f4b9e3b..6b1d8ab0d2 100644
 --- a/gfx/layers/apz/src/GestureEventListener.cpp
 +++ b/gfx/layers/apz/src/GestureEventListener.cpp
 @@ -66,8 +66,12 @@ ScreenCoord GestureEventListener::GetYSpanFromGestureStartPoint() {

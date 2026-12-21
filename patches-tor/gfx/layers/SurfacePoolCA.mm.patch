@@ -1,5 +1,5 @@
 diff --git a/gfx/layers/SurfacePoolCA.mm b/gfx/layers/SurfacePoolCA.mm
-index b7f824686b4d..806e2a49ecb2 100644
+index b7f824686b..806e2a49ec 100644
 --- a/gfx/layers/SurfacePoolCA.mm
 +++ b/gfx/layers/SurfacePoolCA.mm
 @@ -17,11 +17,6 @@

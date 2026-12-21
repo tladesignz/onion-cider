@@ -1,6 +1,6 @@
 diff --git a/widget/uikit/nsPrintSettingsServiceUIKit.mm b/widget/uikit/nsPrintSettingsServiceUIKit.mm
 new file mode 100644
-index 000000000000..97cff53376ee
+index 0000000000..97cff53376
 --- /dev/null
 +++ b/widget/uikit/nsPrintSettingsServiceUIKit.mm
 @@ -0,0 +1,33 @@

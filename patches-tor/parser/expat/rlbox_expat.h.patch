@@ -1,5 +1,5 @@
 diff --git a/parser/expat/rlbox_expat.h b/parser/expat/rlbox_expat.h
-index cebd90be580d..d62b8dc8f9c7 100644
+index cebd90be58..d62b8dc8f9 100644
 --- a/parser/expat/rlbox_expat.h
 +++ b/parser/expat/rlbox_expat.h
 @@ -10,7 +10,8 @@

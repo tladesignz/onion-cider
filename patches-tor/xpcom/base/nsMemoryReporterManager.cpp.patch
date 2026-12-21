@@ -1,8 +1,8 @@
 diff --git a/xpcom/base/nsMemoryReporterManager.cpp b/xpcom/base/nsMemoryReporterManager.cpp
-index e3b1fe37a843..f7a0e8c1a80a 100644
+index ceb971189b..0f47811e48 100644
 --- a/xpcom/base/nsMemoryReporterManager.cpp
 +++ b/xpcom/base/nsMemoryReporterManager.cpp
-@@ -400,13 +400,15 @@ static void XMappingIter(int64_t& aVsize, int64_t& aResident,
+@@ -401,13 +401,15 @@ static void XMappingIter(int64_t& aVsize, int64_t& aResident,
    return NS_OK;
  }
  
@@ -22,7 +22,7 @@ index e3b1fe37a843..f7a0e8c1a80a 100644
  
  [[nodiscard]] static bool GetTaskBasicInfo(struct task_basic_info* aTi) {
    mach_msg_type_number_t count = TASK_BASIC_INFO_COUNT;
-@@ -460,7 +462,8 @@ static void XMappingIter(int64_t& aVsize, int64_t& aResident,
+@@ -461,7 +463,8 @@ static void XMappingIter(int64_t& aVsize, int64_t& aResident,
    return ResidentDistinguishedAmountHelper(aN, /* doPurge = */ true);
  }
  
@@ -32,7 +32,7 @@ index e3b1fe37a843..f7a0e8c1a80a 100644
  
  static bool InSharedRegion(mach_vm_address_t aAddr, cpu_type_t aType) {
    mach_vm_address_t base;
-@@ -581,6 +584,7 @@ static bool InSharedRegion(mach_vm_address_t aAddr, cpu_type_t aType) {
+@@ -582,6 +585,7 @@ static bool InSharedRegion(mach_vm_address_t aAddr, cpu_type_t aType) {
    *aN = privatePages * pageSize;
    return NS_OK;
  }
@@ -40,7 +40,7 @@ index e3b1fe37a843..f7a0e8c1a80a 100644
  
  [[nodiscard]] static nsresult PhysicalFootprintAmount(int64_t* aN,
                                                        mach_port_t aPort = 0) {
-@@ -1043,6 +1047,16 @@ class ResidentReporter final : public nsIMemoryReporter {
+@@ -1044,6 +1048,16 @@ class ResidentReporter final : public nsIMemoryReporter {
  "time.");
        // clang-format on
      }

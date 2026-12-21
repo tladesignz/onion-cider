@@ -1,5 +1,5 @@
 diff --git a/mobile/shared/components/geckoview/GeckoViewPrompter.sys.mjs b/mobile/shared/components/geckoview/GeckoViewPrompter.sys.mjs
-index 1575183eb4e3..10f6b6e7fdcd 100644
+index 1575183eb4..10f6b6e7fd 100644
 --- a/mobile/shared/components/geckoview/GeckoViewPrompter.sys.mjs
 +++ b/mobile/shared/components/geckoview/GeckoViewPrompter.sys.mjs
 @@ -96,9 +96,11 @@ export class GeckoViewPrompter {

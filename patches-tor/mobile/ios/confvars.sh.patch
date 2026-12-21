@@ -1,6 +1,6 @@
 diff --git a/mobile/ios/confvars.sh b/mobile/ios/confvars.sh
 new file mode 100644
-index 000000000000..c4e5a1585c23
+index 0000000000..c4e5a1585c
 --- /dev/null
 +++ b/mobile/ios/confvars.sh
 @@ -0,0 +1,8 @@

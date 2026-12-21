@@ -1,8 +1,8 @@
 diff --git a/mobile/shared/modules/geckoview/GeckoViewStorageController.sys.mjs b/mobile/shared/modules/geckoview/GeckoViewStorageController.sys.mjs
-index 2d11ab39b4bf..81dd3757fe69 100644
+index 1be98f6b31..5281654c95 100644
 --- a/mobile/shared/modules/geckoview/GeckoViewStorageController.sys.mjs
 +++ b/mobile/shared/modules/geckoview/GeckoViewStorageController.sys.mjs
-@@ -99,7 +99,7 @@ export const GeckoViewStorageController = {
+@@ -98,7 +98,7 @@ export const GeckoViewStorageController = {
  
      switch (aEvent) {
        case "GeckoView:ClearData": {
@@ -11,7 +11,7 @@ index 2d11ab39b4bf..81dd3757fe69 100644
          break;
        }
        case "GeckoView:ClearSessionContextData": {
-@@ -199,11 +199,100 @@ export const GeckoViewStorageController = {
+@@ -198,11 +198,100 @@ export const GeckoViewStorageController = {
          );
          break;
        }
@@ -113,7 +113,7 @@ index 2d11ab39b4bf..81dd3757fe69 100644
  
      // storageAccessAPI permissions record every site that the user
      // interacted with and thus mirror history quite closely. It makes
-@@ -217,13 +306,23 @@ export const GeckoViewStorageController = {
+@@ -216,13 +305,23 @@ export const GeckoViewStorageController = {
        await new Promise(resolve => {
          Services.clearData.deleteUserInteractionForClearingHistory(
            principals,

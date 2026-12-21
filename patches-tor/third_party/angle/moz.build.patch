@@ -1,5 +1,5 @@
 diff --git a/third_party/angle/moz.build b/third_party/angle/moz.build
-index f5125e6e8920..4f3512c2f98e 100644
+index f5125e6e89..4f3512c2f9 100644
 --- a/third_party/angle/moz.build
 +++ b/third_party/angle/moz.build
 @@ -42,7 +42,7 @@ if CONFIG["OS_TARGET"] == "WINNT":

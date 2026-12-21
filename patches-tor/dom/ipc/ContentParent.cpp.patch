@@ -1,8 +1,8 @@
 diff --git a/dom/ipc/ContentParent.cpp b/dom/ipc/ContentParent.cpp
-index 0ca8f0330ec2..07fcd2d8387c 100644
+index 4c0c10a499..1fc524721d 100644
 --- a/dom/ipc/ContentParent.cpp
 +++ b/dom/ipc/ContentParent.cpp
-@@ -2965,14 +2965,15 @@ bool ContentParent::InitInternal(ProcessPriority aInitialPriority) {
+@@ -2946,14 +2946,15 @@ bool ContentParent::InitInternal(ProcessPriority aInitialPriority) {
    Endpoint<PVRManagerChild> vrBridge;
    Endpoint<PRemoteMediaManagerChild> videoManager;
    AutoTArray<uint32_t, 4> namespaces;
@@ -20,7 +20,7 @@ index 0ca8f0330ec2..07fcd2d8387c 100644
    } else {
      // This can fail if we've already started shutting down the compositor
      // thread. See Bug 1562763 comment 8. On Android this can fail we are are
-@@ -3144,16 +3145,17 @@ void ContentParent::OnCompositorUnexpectedShutdown() {
+@@ -3125,16 +3126,17 @@ void ContentParent::OnCompositorUnexpectedShutdown() {
    Endpoint<PVRManagerChild> vrBridge;
    Endpoint<PRemoteMediaManagerChild> videoManager;
    AutoTArray<uint32_t, 4> namespaces;
@@ -40,7 +40,7 @@ index 0ca8f0330ec2..07fcd2d8387c 100644
  }
  
  void ContentParent::OnCompositorDeviceReset() {
-@@ -3912,9 +3914,16 @@ ContentParent::Observe(nsISupports* aSubject, const char* aTopic,
+@@ -3892,9 +3894,16 @@ ContentParent::Observe(nsISupports* aSubject, const char* aTopic,
  
    // listening for memory pressure event
    if (!strcmp(aTopic, "memory-pressure")) {
@@ -58,7 +58,7 @@ index 0ca8f0330ec2..07fcd2d8387c 100644
    } else if (!strcmp(aTopic, "application-background")) {
      (void)SendApplicationBackground();
    } else if (!strcmp(aTopic, "application-foreground")) {
-@@ -8182,6 +8191,17 @@ IPCResult ContentParent::RecvKillGPUProcess() {
+@@ -8185,6 +8194,17 @@ IPCResult ContentParent::RecvKillGPUProcess() {
  }
  #endif
  

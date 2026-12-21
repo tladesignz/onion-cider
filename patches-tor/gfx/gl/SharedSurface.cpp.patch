@@ -1,5 +1,5 @@
 diff --git a/gfx/gl/SharedSurface.cpp b/gfx/gl/SharedSurface.cpp
-index 76fb0d540d6d..afcc3d8f0a04 100644
+index 76fb0d540d..afcc3d8f0a 100644
 --- a/gfx/gl/SharedSurface.cpp
 +++ b/gfx/gl/SharedSurface.cpp
 @@ -28,7 +28,7 @@

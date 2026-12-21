@@ -1,5 +1,5 @@
 diff --git a/js/src/jit/arm64/vixl/Cpu-vixl.cpp b/js/src/jit/arm64/vixl/Cpu-vixl.cpp
-index b05d52402d47..734d452b1548 100644
+index b05d52402d..734d452b15 100644
 --- a/js/src/jit/arm64/vixl/Cpu-vixl.cpp
 +++ b/js/src/jit/arm64/vixl/Cpu-vixl.cpp
 @@ -33,6 +33,10 @@

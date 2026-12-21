@@ -1,5 +1,5 @@
 diff --git a/widget/CommandList.inc b/widget/CommandList.inc
-index fe99dc00b5b1..7735ce64bc3a 100644
+index fe99dc00b5..7735ce64bc 100644
 --- a/widget/CommandList.inc
 +++ b/widget/CommandList.inc
 @@ -34,6 +34,7 @@ NS_DEFINE_COMMAND(DeleteCharBackward, cmd_deleteCharBackward)

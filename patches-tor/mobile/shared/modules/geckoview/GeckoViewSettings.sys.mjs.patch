@@ -1,5 +1,5 @@
 diff --git a/mobile/shared/modules/geckoview/GeckoViewSettings.sys.mjs b/mobile/shared/modules/geckoview/GeckoViewSettings.sys.mjs
-index 8fb59f0a7f72..f4f2d4484e88 100644
+index 8fb59f0a7f..f4f2d4484e 100644
 --- a/mobile/shared/modules/geckoview/GeckoViewSettings.sys.mjs
 +++ b/mobile/shared/modules/geckoview/GeckoViewSettings.sys.mjs
 @@ -32,6 +32,10 @@ export class GeckoViewSettings extends GeckoViewModule {

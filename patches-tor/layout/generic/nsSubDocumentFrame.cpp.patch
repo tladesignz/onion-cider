@@ -1,0 +1,50 @@
+diff --git a/layout/generic/nsSubDocumentFrame.cpp b/layout/generic/nsSubDocumentFrame.cpp
+index 08eda31355..e786e44a53 100644
+--- a/layout/generic/nsSubDocumentFrame.cpp
++++ b/layout/generic/nsSubDocumentFrame.cpp
+@@ -1019,9 +1019,9 @@ auto nsSubDocumentFrame::GetRemotePaintData() const -> RemoteFramePaintData {
+ 
+ void nsSubDocumentFrame::ResetFrameLoader(RetainPaintData aRetain) {
+   if (aRetain == RetainPaintData::Yes && mFrameLoader) {
+-    mRetainedRemoteFrame = Some(GetRemotePaintData());
++    SetRetainedRemoteFrame(Some(GetRemotePaintData()));
+   } else {
+-    mRetainedRemoteFrame.reset();
++    SetRetainedRemoteFrame(Nothing());
+   }
+   mFrameLoader = nullptr;
+   ClearDisplayItems();
+@@ -1029,11 +1029,24 @@ void nsSubDocumentFrame::ResetFrameLoader(RetainPaintData aRetain) {
+ }
+ 
+ void nsSubDocumentFrame::ClearRetainedPaintData() {
+-  mRetainedRemoteFrame.reset();
++  SetRetainedRemoteFrame(Nothing());
+   ClearDisplayItems();
+   InvalidateFrameSubtree();
+ }
+ 
++void nsSubDocumentFrame::SetRetainedRemoteFrame(
++    Maybe<RemoteFramePaintData>&& aPaintData) {
++  const bool wasRetained = mRetainedRemoteFrame.isSome();
++  mRetainedRemoteFrame = std::move(aPaintData);
++  if (wasRetained == mRetainedRemoteFrame.isSome()) {
++    return;
++  }
++
++  if (nsIWidget* widget = GetNearestWidget()) {
++    widget->RemoteFramePaintRetainedChanged(mRetainedRemoteFrame.isSome());
++  }
++}
++
+ // XXX this should be called ObtainDocShell or something like that,
+ // to indicate that it could have side effects
+ nsIDocShell* nsSubDocumentFrame::GetDocShell() const {
+@@ -1083,6 +1096,7 @@ nsresult nsSubDocumentFrame::BeginSwapDocShells(nsIFrame* aOther) {
+     return NS_ERROR_NOT_IMPLEMENTED;
+   }
+ 
++  SetRetainedRemoteFrame(Nothing());
+   ClearDisplayItems();
+   other->ClearDisplayItems();
+ 

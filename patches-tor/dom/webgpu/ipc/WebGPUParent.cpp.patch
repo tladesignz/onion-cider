@@ -1,0 +1,22 @@
+diff --git a/dom/webgpu/ipc/WebGPUParent.cpp b/dom/webgpu/ipc/WebGPUParent.cpp
+index 62697f1a05..92468c6d9a 100644
+--- a/dom/webgpu/ipc/WebGPUParent.cpp
++++ b/dom/webgpu/ipc/WebGPUParent.cpp
+@@ -29,7 +29,7 @@
+ #  include "mozilla/webgpu/SharedTextureDMABuf.h"
+ #endif
+ 
+-#if defined(XP_MACOSX)
++#if defined(XP_MACOSX) || defined(XP_IOS)
+ #  include "mozilla/webgpu/SharedTextureMacIOSurface.h"
+ #endif
+ 
+@@ -168,7 +168,7 @@ extern ffi::WGPUDMABufInfo wgpu_server_get_dma_buf_info(
+ }
+ #endif
+ 
+-#if defined(XP_MACOSX)
++#if defined(XP_MACOSX) || defined(XP_IOS)
+ extern uint32_t wgpu_server_get_external_io_surface_id(
+     WGPUWebGPUParentPtr aParent, WGPUTextureId aId) {
+   auto* parent = static_cast<WebGPUParent*>(aParent);

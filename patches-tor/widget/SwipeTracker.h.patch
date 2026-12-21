@@ -1,0 +1,13 @@
+diff --git a/widget/SwipeTracker.h b/widget/SwipeTracker.h
+index 197a9a1e98..8033e844f1 100644
+--- a/widget/SwipeTracker.h
++++ b/widget/SwipeTracker.h
+@@ -19,6 +19,8 @@ class nsRefreshDriver;
+ 
+ namespace mozilla {
+ 
++enum class SwipeInputSource : uint8_t { Touchscreen, Touchpad };
++
+ /**
+  * SwipeTracker turns PanGestureInput events into swipe events
+  * (WidgetSimpleGestureEvent) and dispatches them into Gecko.

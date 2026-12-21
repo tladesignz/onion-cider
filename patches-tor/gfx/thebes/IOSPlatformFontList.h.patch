@@ -1,5 +1,5 @@
 diff --git a/gfx/thebes/IOSPlatformFontList.h b/gfx/thebes/IOSPlatformFontList.h
-index c24caaf7f8b4..d827215f40cb 100644
+index c24caaf7f8..d827215f40 100644
 --- a/gfx/thebes/IOSPlatformFontList.h
 +++ b/gfx/thebes/IOSPlatformFontList.h
 @@ -20,6 +20,13 @@ class IOSPlatformFontList final : public CoreTextFontList {

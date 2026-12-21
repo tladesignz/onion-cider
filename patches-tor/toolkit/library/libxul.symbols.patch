@@ -1,5 +1,5 @@
 diff --git a/toolkit/library/libxul.symbols b/toolkit/library/libxul.symbols
-index e63e3e74426b..98795d8182b8 100644
+index e63e3e7442..98795d8182 100644
 --- a/toolkit/library/libxul.symbols
 +++ b/toolkit/library/libxul.symbols
 @@ -3,7 +3,13 @@ uprofiler_get

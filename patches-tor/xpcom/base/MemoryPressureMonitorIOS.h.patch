@@ -1,6 +1,6 @@
 diff --git a/xpcom/base/MemoryPressureMonitorIOS.h b/xpcom/base/MemoryPressureMonitorIOS.h
 new file mode 100644
-index 000000000000..66a6ccdf7f21
+index 0000000000..66a6ccdf7f
 --- /dev/null
 +++ b/xpcom/base/MemoryPressureMonitorIOS.h
 @@ -0,0 +1,55 @@

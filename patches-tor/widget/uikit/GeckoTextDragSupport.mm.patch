@@ -1,6 +1,6 @@
 diff --git a/widget/uikit/GeckoTextDragSupport.mm b/widget/uikit/GeckoTextDragSupport.mm
 new file mode 100644
-index 000000000000..1294282d8830
+index 0000000000..1294282d88
 --- /dev/null
 +++ b/widget/uikit/GeckoTextDragSupport.mm
 @@ -0,0 +1,568 @@

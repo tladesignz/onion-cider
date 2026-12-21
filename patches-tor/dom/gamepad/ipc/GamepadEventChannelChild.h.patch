@@ -1,5 +1,5 @@
 diff --git a/dom/gamepad/ipc/GamepadEventChannelChild.h b/dom/gamepad/ipc/GamepadEventChannelChild.h
-index d53940725fde..8e9c9bedf8b9 100644
+index d53940725f..8e9c9bedf8 100644
 --- a/dom/gamepad/ipc/GamepadEventChannelChild.h
 +++ b/dom/gamepad/ipc/GamepadEventChannelChild.h
 @@ -17,10 +17,12 @@ class GamepadEventChannelChild final : public PGamepadEventChannelChild {

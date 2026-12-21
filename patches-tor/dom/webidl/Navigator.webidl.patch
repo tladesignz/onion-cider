@@ -1,8 +1,8 @@
 diff --git a/dom/webidl/Navigator.webidl b/dom/webidl/Navigator.webidl
-index 2f37af3176b5..bc62a788ff7a 100644
+index b7000c6a03..df89d70583 100644
 --- a/dom/webidl/Navigator.webidl
 +++ b/dom/webidl/Navigator.webidl
-@@ -48,7 +48,7 @@ interface mixin NavigatorID {
+@@ -50,7 +50,7 @@ interface mixin NavigatorID {
    readonly attribute DOMString appCodeName; // constant "Mozilla"
    [Constant, Cached]
    readonly attribute DOMString appName; // constant "Netscape"
@@ -11,7 +11,7 @@ index 2f37af3176b5..bc62a788ff7a 100644
    readonly attribute DOMString appVersion;
    [Pure, Cached, Throws, NeedsCallerType]
    readonly attribute DOMString platform;
-@@ -174,7 +174,7 @@ partial interface Navigator {
+@@ -176,7 +176,7 @@ partial interface Navigator {
  };
  
  partial interface Navigator {
@@ -20,7 +20,7 @@ index 2f37af3176b5..bc62a788ff7a 100644
    readonly attribute DOMString oscpu;
    // WebKit/Blink support this; Trident/Presto do not.
    readonly attribute DOMString vendor;
-@@ -184,7 +184,7 @@ partial interface Navigator {
+@@ -186,7 +186,7 @@ partial interface Navigator {
    readonly attribute DOMString productSub;
    // WebKit/Blink/Trident/Presto support this.
    readonly attribute boolean cookieEnabled;

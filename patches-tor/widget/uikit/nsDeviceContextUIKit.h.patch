@@ -1,6 +1,6 @@
 diff --git a/widget/uikit/nsDeviceContextUIKit.h b/widget/uikit/nsDeviceContextUIKit.h
 new file mode 100644
-index 000000000000..0e2371c69706
+index 0000000000..0e2371c697
 --- /dev/null
 +++ b/widget/uikit/nsDeviceContextUIKit.h
 @@ -0,0 +1,33 @@

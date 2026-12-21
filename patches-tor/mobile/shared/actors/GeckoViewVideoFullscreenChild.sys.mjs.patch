@@ -1,6 +1,6 @@
 diff --git a/mobile/shared/actors/GeckoViewVideoFullscreenChild.sys.mjs b/mobile/shared/actors/GeckoViewVideoFullscreenChild.sys.mjs
 new file mode 100644
-index 000000000000..e410be395ef2
+index 0000000000..e410be395e
 --- /dev/null
 +++ b/mobile/shared/actors/GeckoViewVideoFullscreenChild.sys.mjs
 @@ -0,0 +1,207 @@

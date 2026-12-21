@@ -1,5 +1,5 @@
 diff --git a/mobile/shared/actors/ContentDelegateParent.sys.mjs b/mobile/shared/actors/ContentDelegateParent.sys.mjs
-index 0b34e150741a..b2277d7d3283 100644
+index 0b34e15074..b2277d7d32 100644
 --- a/mobile/shared/actors/ContentDelegateParent.sys.mjs
 +++ b/mobile/shared/actors/ContentDelegateParent.sys.mjs
 @@ -20,11 +20,18 @@ export class ContentDelegateParent extends GeckoViewActorParent {

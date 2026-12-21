@@ -1,5 +1,5 @@
 diff --git a/dom/gamepad/ipc/GamepadEventChannelParent.h b/dom/gamepad/ipc/GamepadEventChannelParent.h
-index 84d3956054ec..e9cbf0ae9215 100644
+index 84d3956054..e9cbf0ae92 100644
 --- a/dom/gamepad/ipc/GamepadEventChannelParent.h
 +++ b/dom/gamepad/ipc/GamepadEventChannelParent.h
 @@ -6,6 +6,12 @@

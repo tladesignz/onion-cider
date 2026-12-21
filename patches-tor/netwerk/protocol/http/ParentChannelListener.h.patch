@@ -1,5 +1,5 @@
 diff --git a/netwerk/protocol/http/ParentChannelListener.h b/netwerk/protocol/http/ParentChannelListener.h
-index 8b1dbcdccb46..82a2461e9dac 100644
+index 8b1dbcdccb..82a2461e9d 100644
 --- a/netwerk/protocol/http/ParentChannelListener.h
 +++ b/netwerk/protocol/http/ParentChannelListener.h
 @@ -60,6 +60,10 @@ class ParentChannelListener final : public nsIInterfaceRequestor,

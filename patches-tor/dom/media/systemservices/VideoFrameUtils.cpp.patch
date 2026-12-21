@@ -1,5 +1,5 @@
 diff --git a/dom/media/systemservices/VideoFrameUtils.cpp b/dom/media/systemservices/VideoFrameUtils.cpp
-index bdc21e1c265a..93dc717f8565 100644
+index bdc21e1c26..93dc717f85 100644
 --- a/dom/media/systemservices/VideoFrameUtils.cpp
 +++ b/dom/media/systemservices/VideoFrameUtils.cpp
 @@ -6,6 +6,7 @@

@@ -1,8 +1,8 @@
 diff --git a/dom/notification/NotificationParent.cpp b/dom/notification/NotificationParent.cpp
-index c807aa512027..ee240e25ece9 100644
+index 684a702b4e..c0e7adadc5 100644
 --- a/dom/notification/NotificationParent.cpp
 +++ b/dom/notification/NotificationParent.cpp
-@@ -119,7 +119,7 @@ class NotificationCallbacks final : public NotificationCallbacksCommon {
+@@ -117,7 +117,7 @@ class NotificationCallbacks final : public NotificationCallbacksCommon {
  
  nsresult NotificationParent::OnAlertShow() {
    if (!mResolver) {

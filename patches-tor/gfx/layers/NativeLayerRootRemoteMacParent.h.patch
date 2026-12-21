@@ -1,5 +1,5 @@
 diff --git a/gfx/layers/NativeLayerRootRemoteMacParent.h b/gfx/layers/NativeLayerRootRemoteMacParent.h
-index 484a45d00f59..9b1a9f1d6454 100644
+index 484a45d00f..9b1a9f1d64 100644
 --- a/gfx/layers/NativeLayerRootRemoteMacParent.h
 +++ b/gfx/layers/NativeLayerRootRemoteMacParent.h
 @@ -23,6 +23,10 @@ class NativeLayerRootRemoteMacParent final : public NativeLayerRemoteParent {
