@@ -52,7 +52,7 @@ final class SettingsViewController: SettingsTableViewController {
     
     var displayedSections: [Section] {
         var hiddenSections: Set<Section> = []
-        let unsandboxed = getEntitlementValue("com.apple.private.security.no-sandbox")
+        let unsandboxed = true //getEntitlementValue("com.apple.private.security.no-sandbox")
         
         if !BrowserUpdates.shared.hasUpdate {
             hiddenSections.insert(.updates)
