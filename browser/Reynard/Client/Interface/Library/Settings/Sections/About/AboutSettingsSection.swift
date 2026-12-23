@@ -55,15 +55,15 @@ final class AboutSettingsSection {
             let info = Bundle.main.infoDictionary
             let version = info?["CFBundleShortVersionString"] as? String ?? "Unknown"
             let build = info?["CFBundleVersion"] as? String ?? "Unknown"
-            return valueCell(title: NSLocalizedString("Reynard Browser", comment: ""), value: "\(version) (\(build))")
+            return valueCell(title: NSLocalizedString("Onin Cider", comment: ""), value: "\(version) (\(build))")
         case .engineVersion:
-            return valueCell(title: NSLocalizedString("Engine Version", comment: ""), value: GeckoRuntime.version)
+            return valueCell(title: NSLocalizedString("Tor Browser", comment: ""), value: GeckoRuntime.version)
         case .sourceCode:
             return linkCell(title: NSLocalizedString("View Source Code", comment: ""))
         case .supportProject:
             return linkCell(title: NSLocalizedString("Support The Project", comment: ""))
         case .githubProfile:
-            return linkCell(title: NSLocalizedString("GitHub - @minh-ton", comment: ""))
+            return linkCell(title: NSLocalizedString("GitHub - @tladesignz", comment: ""))
         }
     }
     
@@ -89,11 +89,11 @@ final class AboutSettingsSection {
     private func url(for row: Row) -> URL? {
         switch row {
         case .sourceCode:
-            return URL(string: "https://github.com/minh-ton/reynard-browser")
+            return URL(string: "https://github.com/tladesignz/onion-cider")
         case .supportProject:
-            return URL(string: "https://buymeacoffee.com/hnimnot")
+            return URL(string: "https://onionbrowser.com/donate")
         case .githubProfile:
-            return URL(string: "https://github.com/minh-ton")
+            return URL(string: "https://github.com/tladesignz/")
         case .experimentalFeatures, .appVersion, .engineVersion:
             return nil
         }
