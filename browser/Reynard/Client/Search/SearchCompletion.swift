@@ -82,7 +82,7 @@ private extension SearchCompletion.Provider {
             endpoint = "https://api.bing.com/osjson.aspx"
             queryItems = [URLQueryItem(name: "query", value: query)]
         case .duckduckgo:
-            endpoint = "https://duckduckgo.com/ac/"
+            endpoint = "https://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion/ac/"
             queryItems = [
                 URLQueryItem(name: "q", value: query),
                 URLQueryItem(name: "type", value: "list"),

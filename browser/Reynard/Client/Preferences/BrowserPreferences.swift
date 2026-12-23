@@ -38,9 +38,9 @@ final class BrowserPreferences {
         
         UserDefaults.standard.register(defaults: [
             // Search
-            key("SearchSettings", "searchEngine"): SearchEngine.google.rawValue,
+            key("SearchSettings", "searchEngine"): SearchEngine.duckDuckGo.rawValue,
             key("SearchSettings", "customSearchTemplate"): "",
-            key("SearchSettings", "searchSuggestionProvider"): SearchCompletion.Provider.google.rawValue,
+            key("SearchSettings", "searchSuggestionProvider"): SearchCompletion.Provider.duckduckgo.rawValue,
             key("SearchSettings", "showSearchSuggestions"): true,
             key("SearchSettings", "showSearchSuggestionsInPrivateBrowsing"): true,
             key("SearchSettings", "searchBrowsingHistory"): true,
@@ -206,8 +206,8 @@ final class BrowserPreferences {
     struct SearchSettings {
         static var searchEngine: SearchEngine {
             get {
-                let rawValue = prefs.string(forSetting: "SearchSettings", key: "searchEngine") ?? SearchEngine.google.rawValue
-                return SearchEngine(rawValue: rawValue) ?? .google
+                let rawValue = prefs.string(forSetting: "SearchSettings", key: "searchEngine") ?? SearchEngine.duckDuckGo.rawValue
+                return SearchEngine(rawValue: rawValue) ?? .duckDuckGo
             }
             set {
                 prefs.set(newValue.rawValue, forSetting: "SearchSettings", key: "searchEngine")
@@ -225,8 +225,8 @@ final class BrowserPreferences {
         
         static var searchSuggestionProvider: SearchCompletion.Provider {
             get {
-                let rawValue = prefs.string(forSetting: "SearchSettings", key: "searchSuggestionProvider") ?? SearchCompletion.Provider.google.rawValue
-                return SearchCompletion.Provider(rawValue: rawValue) ?? .google
+                let rawValue = prefs.string(forSetting: "SearchSettings", key: "searchSuggestionProvider") ?? SearchCompletion.Provider.duckduckgo.rawValue
+                return SearchCompletion.Provider(rawValue: rawValue) ?? .duckduckgo
             }
             set {
                 prefs.set(newValue.rawValue, forSetting: "SearchSettings", key: "searchSuggestionProvider")

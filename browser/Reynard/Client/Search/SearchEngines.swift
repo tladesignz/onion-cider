@@ -64,7 +64,7 @@ enum SearchEngine: String, CaseIterable {
         case .brave:
             return "https://search.brave.com/search?q=%s"
         case .duckDuckGo:
-            return "https://duckduckgo.com/?q=%s"
+            return "https://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion/?q=%s"
         case .ecosia:
             return "https://www.ecosia.org/search?q=%s"
         case .startpage:
