@@ -52,7 +52,7 @@ struct PrivacySettingsSection {
         case .dnsOverHTTPS:
             let destination = BridgesConfViewController()
             destination.delegate = viewController
-            viewController.navigationController?.pushViewController(destination, animated: true)
+            viewController.present(UINavigationController(rootViewController: destination), animated: true)
         case .trackingProtection:
             let destination = TrackingProtectionPreferencesViewController()
             viewController.navigationController?.pushViewController(destination, animated: true)
