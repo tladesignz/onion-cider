@@ -1,0 +1,15 @@
+diff --git a/toolkit/components/moz.build b/toolkit/components/moz.build
+index fc1584cba3..9a43841c6c 100644
+--- a/toolkit/components/moz.build
++++ b/toolkit/components/moz.build
+@@ -90,7 +90,9 @@ DIRS += [
+     "thumbnails",
+     "timermanager",
+     "tooltiptext",
+-    "tor-launcher",
++    # Exclude "tor-launcher": Onion Cider manages Tor externally
++    # (TorManager/IPtProxy) and sets the SOCKS proxy prefs itself.
++    # "tor-launcher",
+     "typeaheadfind",
+     "utils",
+     "url-classifier",

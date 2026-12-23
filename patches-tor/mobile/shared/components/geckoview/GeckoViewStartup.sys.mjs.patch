@@ -1,8 +1,16 @@
 diff --git a/mobile/shared/components/geckoview/GeckoViewStartup.sys.mjs b/mobile/shared/components/geckoview/GeckoViewStartup.sys.mjs
-index 9b710fbe15..a8e24bef1a 100644
+index 9b710fbe15..bce732986d 100644
 --- a/mobile/shared/components/geckoview/GeckoViewStartup.sys.mjs
 +++ b/mobile/shared/components/geckoview/GeckoViewStartup.sys.mjs
-@@ -183,6 +183,11 @@ export class GeckoViewStartup {
+@@ -4,6 +4,7 @@
+ 
+ import { DelayedInit } from "resource://gre/modules/DelayedInit.sys.mjs";
+ import { GeckoViewUtils } from "resource://gre/modules/GeckoViewUtils.sys.mjs";
++import { AppConstants } from "resource://gre/modules/AppConstants.sys.mjs";
+ 
+ const lazy = {};
+ 
+@@ -183,6 +184,11 @@ export class GeckoViewStartup {
              "GeckoView:GetPermissionsByURI",
              "GeckoView:SetPermission",
              "GeckoView:SetPermissionByURI",
@@ -14,7 +22,7 @@ index 9b710fbe15..a8e24bef1a 100644
            ],
          });
  
-@@ -341,6 +346,23 @@ export class GeckoViewStartup {
+@@ -341,6 +347,23 @@ export class GeckoViewStartup {
            ged: ["GeckoView:Autofill:GetAddressStructure"],
          });
  
@@ -38,16 +46,49 @@ index 9b710fbe15..a8e24bef1a 100644
          break;
        }
  
-@@ -387,6 +409,12 @@ export class GeckoViewStartup {
-         lazy.TorAndroidIntegration.init();
+@@ -384,9 +407,27 @@ export class GeckoViewStartup {
+         this.#migratePreferences();
+ 
+         lazy.SecurityLevelNotificationAndroid.ready();
+-        lazy.TorAndroidIntegration.init();
++        // Onion Cider manages Tor externally (TorManager/IPtProxy) and the
++        // engine's tor-launcher component is not built, so the Android tor
++        // integration glue (which lazy-imports TorProviderBuilder) must not
++        // run here.
++        if (AppConstants.platform == "android") {
++          lazy.TorAndroidIntegration.init();
++        }
          Services.obs.addObserver(this, "browser-idle-startup-tasks-finished");
          Services.obs.addObserver(this, "handlersvc-store-initialized");
 +
-+        // We have no equivalent to GeckoView:InitialForeground, but have this notification sent from nsAppShell. Use this to initialize DoHController
-+        Services.obs.addObserver(
-+          () => lazy.DoHController.init(),
-+          "geckoview-initial-foreground"
-+        );
++        // Onion Cider routes all traffic through Tor's SOCKS proxy, so the
++        // engine's DoH controller is pointless here and its startup path
++        // throws on iOS (network-link-service and parental-controls-service
++        // are not registered in this build).
++        if (AppConstants.platform == "android") {
++          // We have no equivalent to GeckoView:InitialForeground, but have this notification sent from nsAppShell. Use this to initialize DoHController
++          Services.obs.addObserver(
++            () => lazy.DoHController.init(),
++            "geckoview-initial-foreground"
++          );
++        }
          Services.obs.addObserver(
            this,
            "network:request-local-network-permission"
+@@ -438,11 +479,12 @@ export class GeckoViewStartup {
+         // is only going to be notified when the application was first paused.
+         Services.obs.notifyObservers(null, "geckoview-initial-foreground");
+ 
+-        // This pref is set when during GeckoEngine initialization
+-        // and holds the value of FxNimbus.doh.autoselect-enabled (see nimbus.fml.yaml)
+-        // We check it here insead of using GeckoViewUtils.addLazyPrefObserver
+-        // because GeckoView:ResetUserPrefs also clears it during startup.
++        // Onion Cider routes all traffic through Tor's SOCKS proxy, so the
++        // engine's DoH controller is pointless here and its startup path
++        // throws on iOS (network-link-service and parental-controls-service
++        // are not registered in this build).
+         if (
++          AppConstants.platform == "android" &&
+           Services.prefs.getBoolPref("network.android_doh.autoselect_enabled")
+         ) {
+           debug`init DoH controller`;

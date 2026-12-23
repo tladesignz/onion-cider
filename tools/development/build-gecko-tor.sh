@@ -52,6 +52,7 @@ fi
 	echo "ac_add_options --enable-lto"
 	echo "ac_add_options --disable-debug"
 	echo "ac_add_options --disable-tests"
+	echo "ac_add_options --disable-tor-rust-integration"
 	echo "ac_add_options --enable-bootstrap"
 	if [ "$USE_SCCACHE" = true ]; then
 		echo "mk_add_options 'export RUSTC_WRAPPER=$SCCACHE_BIN'"
